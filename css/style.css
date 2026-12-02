@@ -1,0 +1,165 @@
+
+/* =========================================
+   SPEAKUP LMS - GLOBAL STYLE
+========================================= */
+
+/* COMPONENTS */
+@import url("./components/components.css");
+
+
+/* =========================================
+   1. DESIGN SYSTEM
+========================================= */
+
+:root {
+    /* Brand */
+    --primary: #687961;
+    --primary-dark: #52644d;
+    --primary-light: #e6ebe2;
+
+    /* Sidebar */
+    --sidebar-bg: #303a33;
+    --sidebar-text: #d5dbd1;
+    --sidebar-muted: #9ca99b;
+    --sidebar-active: #53674f;
+
+    /* Background */
+    --background: #e9eae6;
+    --surface: #fffdf8;
+    --surface-secondary: #f4f3ed;
+
+    /* Text */
+    --text-primary: #343b33;
+    --text-secondary: #777d73;
+    --text-muted: #9da198;
+
+    /* Border */
+    --border: #e5e5dc;
+
+    /* Status */
+    --success: #6c8965;
+    --warning: #b18b43;
+    --danger: #b56d65;
+    --info: #668b9b;
+
+    /* Layout */
+    --sidebar-width: 258px;
+    --header-height: 74px;
+
+    /* Radius */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+    /* Shadow */
+    --shadow-sm: 0 2px 8px rgba(40, 45, 35, 0.04);
+    --shadow-md: 0 4px 16px rgba(40, 45, 35, 0.06);
+
+    /* Animation */
+    --transition: 0.2s ease;
+}
+
+
+/* =========================================
+   2. RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background: var(--background);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+svg {
+    display: block;
+}
+
+
+/* =========================================
+   3. APP LAYOUT
+========================================= */
+
+.app-layout {
+    min-height: 100vh;
+}
+
+.main-area {
+    min-height: 100vh;
+    margin-left: var(--sidebar-width);
+    display: flex;
+    flex-direction: column;
+    transition: margin var(--transition);
+}
+
+.page-content {
+    flex: 1;
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 28px;
+}
+
+
+/* =========================================
+   4. RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+    :root {
+        --sidebar-width: 230px;
+    }
+
+    .page-content {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 850px) {
+    :root {
+        --sidebar-width: 76px;
+    }
+
+    .page-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    :root {
+        --sidebar-width: 0px;
+        --header-height: 64px;
+    }
+
+    .page-content {
+        padding: 16px;
+    }
+}
