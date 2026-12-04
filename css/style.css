@@ -1,165 +1,52 @@
-
-/* =========================================
-   SPEAKUP LMS - GLOBAL STYLE
-========================================= */
-
-/* COMPONENTS */
-@import url("./components/components.css");
-
-
-/* =========================================
-   1. DESIGN SYSTEM
-========================================= */
-
 :root {
-    /* Brand */
-    --primary: #687961;
-    --primary-dark: #52644d;
-    --primary-light: #e6ebe2;
+  /* Brand */
+  --primary: #426B91;
+  --primary-dark: #355979;
+  --primary-light: #8DB6D9;
 
-    /* Sidebar */
-    --sidebar-bg: #303a33;
-    --sidebar-text: #d5dbd1;
-    --sidebar-muted: #9ca99b;
-    --sidebar-active: #53674f;
+  /* Layout */
+  --sidebar-bg: #24364B;
+  --sidebar-hover: #304A63;
+  --background: #EAF1F7;
+  --surface: #FFFFFF;
+  --surface-secondary: #F4F7FA;
 
-    /* Background */
-    --background: #e9eae6;
-    --surface: #fffdf8;
-    --surface-secondary: #f4f3ed;
+  /* Text */
+  --text-primary: #263442;
+  --text-secondary: #586A7A;
+  --text-muted: #8995A1;
 
-    /* Text */
-    --text-primary: #343b33;
-    --text-secondary: #777d73;
-    --text-muted: #9da198;
+  /* Status */
+  --success: #43856A;
+  --warning: #D69A42;
+  --danger: #C65C57;
+  --info: #5484AD;
 
-    /* Border */
-    --border: #e5e5dc;
-
-    /* Status */
-    --success: #6c8965;
-    --warning: #b18b43;
-    --danger: #b56d65;
-    --info: #668b9b;
-
-    /* Layout */
-    --sidebar-width: 258px;
-    --header-height: 74px;
-
-    /* Radius */
-    --radius-sm: 6px;
-    --radius-md: 10px;
-    --radius-lg: 14px;
-
-    /* Shadow */
-    --shadow-sm: 0 2px 8px rgba(40, 45, 35, 0.04);
-    --shadow-md: 0 4px 16px rgba(40, 45, 35, 0.06);
-
-    /* Animation */
-    --transition: 0.2s ease;
+  /* Border */
+  --border: #D8E1E9;
 }
 
+/* DARK MODE - MIDNIGHT NAVY */
+[data-theme="dark"] {
+  --primary: #6F9FC7;
+  --primary-dark: #5484AD;
+  --primary-light: #8DB6D9;
 
-/* =========================================
-   2. RESET
-========================================= */
+  --sidebar-bg: #1B2A3B;
+  --sidebar-hover: #304A63;
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+  --background: #111C2A;
+  --surface: #24364B;
+  --surface-secondary: #1E3043;
 
-html {
-    scroll-behavior: smooth;
-}
+  --text-primary: #F1F5F9;
+  --text-secondary: #B8C6D6;
+  --text-muted: #8495A8;
 
-body {
-    min-height: 100vh;
-    font-family: "Inter", "Segoe UI", Arial, sans-serif;
-    font-size: 14px;
-    line-height: 1.5;
-    color: var(--text-primary);
-    background: var(--background);
-}
+  --border: #35485D;
 
-button,
-input,
-select,
-textarea {
-    font: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-svg {
-    display: block;
-}
-
-
-/* =========================================
-   3. APP LAYOUT
-========================================= */
-
-.app-layout {
-    min-height: 100vh;
-}
-
-.main-area {
-    min-height: 100vh;
-    margin-left: var(--sidebar-width);
-    display: flex;
-    flex-direction: column;
-    transition: margin var(--transition);
-}
-
-.page-content {
-    flex: 1;
-    width: 100%;
-    max-width: 1800px;
-    margin: 0 auto;
-    padding: 28px;
-}
-
-
-/* =========================================
-   4. RESPONSIVE
-========================================= */
-
-@media (max-width: 1100px) {
-    :root {
-        --sidebar-width: 230px;
-    }
-
-    .page-content {
-        padding: 22px;
-    }
-}
-
-@media (max-width: 850px) {
-    :root {
-        --sidebar-width: 76px;
-    }
-
-    .page-content {
-        padding: 20px;
-    }
-}
-
-@media (max-width: 600px) {
-    :root {
-        --sidebar-width: 0px;
-        --header-height: 64px;
-    }
-
-    .page-content {
-        padding: 16px;
-    }
+  --success: #65B58D;
+  --warning: #E5B45D;
+  --danger: #E47772;
+  --info: #8DB6D9;
 }
