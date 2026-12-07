@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/dashboard.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item active">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN AREA -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+
+        <main class="main-content dashboard-page">
+
+            <!-- PAGE HEADER -->
+            <section class="dashboard-header">
+                <div>
+                    <span class="dashboard-eyebrow">WORKSPACE</span>
+                    <h1>Dashboard</h1>
+                    <p>Overview of ongoing activities across SpeakUp LMS.</p>
+                </div>
+
+                <div class="dashboard-date">
+                    <span class="date-icon">▦</span>
+                    <span>Tue, Dec 08, 2026</span>
+                </div>
+            </section>
+
+            <!-- OVERVIEW -->
+            <section class="dashboard-overview">
+                <div class="overview-card">
+                    <div class="overview-icon blue">◫</div>
+                    <div>
+                        <span>Active Classes</span>
+                        <strong>24</strong>
+                        <small>Across all courses</small>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon green">●</div>
+                    <div>
+                        <span>Live Classes</span>
+                        <strong>06</strong>
+                        <small>Currently in progress</small>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon orange">↗</div>
+                    <div>
+                        <span>Pending Tasks</span>
+                        <strong>18</strong>
+                        <small>Require attention</small>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon purple">◷</div>
+                    <div>
+                        <span>Today's Sessions</span>
+                        <strong>32</strong>
+                        <small>Scheduled for today</small>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ACADEMIC OPERATIONS -->
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-eyebrow">LEARNING & OPERATIONS</span>
+                        <h2>Academic Operations</h2>
+                    </div>
+                    <span class="section-count">7 Modules</span>
+                </div>
+
+                <div class="dashboard-widget-grid">
+
+                    <!-- COURSE MANAGEMENT -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon blue">▤</div>
+                            <span class="widget-status status-info">Active</span>
+                        </div>
+                        <h3>Course Management</h3>
+                        <p class="widget-description">Monitor courses and learning programs.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>18</strong>
+                            <span>Active Courses</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Published Courses</span><strong>15</strong></div>
+                            <div><span>Draft Courses</span><strong>03</strong></div>
+                            <div><span>New Enrollments</span><strong>12</strong></div>
+                        </div>
+
+                        <a href="../course-management/course-management.html" class="widget-link">
+                            View Course Management <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- CLASS MANAGEMENT -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon green">▦</div>
+                            <span class="widget-status status-success">On Track</span>
+                        </div>
+                        <h3>Class Management</h3>
+                        <p class="widget-description">Track active classes and their progress.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>24</strong>
+                            <span>Active Classes</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>On Schedule</span><strong>18</strong></div>
+                            <div><span>Behind Schedule</span><strong class="text-warning">04</strong></div>
+                            <div><span>Completed</span><strong>02</strong></div>
+                        </div>
+
+                        <a href="../class-management/class-management.html" class="widget-link">
+                            View Class Management <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- CLASS DISPATCH -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon orange">⇄</div>
+                            <span class="widget-status status-warning">Needs Action</span>
+                        </div>
+                        <h3>Class Dispatch</h3>
+                        <p class="widget-description">Monitor teacher invitations and class assignments.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>08</strong>
+                            <span>Unassigned Classes</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Pending Invitations</span><strong>05</strong></div>
+                            <div><span>Accepted Today</span><strong>07</strong></div>
+                            <div><span>Rejected / Expired</span><strong>02</strong></div>
+                        </div>
+
+                        <a href="../class-dispatch/class-dispatch.html" class="widget-link">
+                            View Class Dispatch <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- LIVE CLASSROOM -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon red">◉</div>
+                            <span class="widget-status status-live">
+                                <i></i> Live Now
+                            </span>
+                        </div>
+                        <h3>Live Classroom</h3>
+                        <p class="widget-description">See classes currently running in real time.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>06</strong>
+                            <span>Live Classes</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Teachers Online</span><strong>06</strong></div>
+                            <div><span>Students Participating</span><strong>31</strong></div>
+                            <div><span>Need Monitoring</span><strong class="text-warning">02</strong></div>
+                        </div>
+
+                        <a href="../live-classroom/live-classroom.html" class="widget-link">
+                            Enter Live Classroom <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- SCHEDULES -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon purple">▣</div>
+                            <span class="widget-status status-info">Today</span>
+                        </div>
+                        <h3>Schedules</h3>
+                        <p class="widget-description">Overview of today's teaching schedule.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>32</strong>
+                            <span>Today's Sessions</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Upcoming Sessions</span><strong>11</strong></div>
+                            <div><span>Schedule Conflicts</span><strong class="text-danger">02</strong></div>
+                            <div><span>Available Teachers</span><strong>14</strong></div>
+                        </div>
+
+                        <a href="../schedules/schedules.html" class="widget-link">
+                            View Schedules <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- ATTENDANCE & EVALUATION -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon teal">✓</div>
+                            <span class="widget-status status-warning">Pending</span>
+                        </div>
+                        <h3>Attendance & Evaluation</h3>
+                        <p class="widget-description">Track attendance records and pending evaluations.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>92.5%</strong>
+                            <span>Average Attendance</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Pending Attendance</span><strong class="text-warning">06</strong></div>
+                            <div><span>Absent Students</span><strong>09</strong></div>
+                            <div><span>Pending Evaluations</span><strong>12</strong></div>
+                        </div>
+
+                        <a href="../attendance-evaluation/attendance-evaluation.html" class="widget-link">
+                            View Attendance & Evaluation <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- ACADEMIC MANAGEMENT -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon navy">◈</div>
+                            <span class="widget-status status-warning">Review Needed</span>
+                        </div>
+                        <h3>Academic Management</h3>
+                        <p class="widget-description">Monitor learning outcomes and class quality.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>86%</strong>
+                            <span>Average Class Progress</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Average Class Quality</span><strong>88%</strong></div>
+                            <div><span>Classes At Risk</span><strong class="text-danger">04</strong></div>
+                            <div><span>Reviews Pending</span><strong>06</strong></div>
+                        </div>
+
+                        <a href="../academic-management/academic-management.html" class="widget-link">
+                            View Academic Management <span>→</span>
+                        </a>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- PEOPLE MANAGEMENT -->
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-eyebrow">PEOPLE & ORGANIZATION</span>
+                        <h2>People Management</h2>
+                    </div>
+                    <span class="section-count">3 Modules</span>
+                </div>
+
+                <div class="dashboard-widget-grid">
+
+                    <!-- STUDENT MANAGEMENT -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon blue">♙</div>
+                            <span class="widget-status status-success">Active</span>
+                        </div>
+                        <h3>Student Management</h3>
+                        <p class="widget-description">Monitor student enrollment and learning activity.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>486</strong>
+                            <span>Total Students</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Active Students</span><strong>412</strong></div>
+                            <div><span>New Students This Month</span><strong>28</strong></div>
+                            <div><span>Inactive Students</span><strong>74</strong></div>
+                        </div>
+
+                        <a href="../student-management/student-management.html" class="widget-link">
+                            View Student Management <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- TEACHER MANAGEMENT -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon green">♟</div>
+                            <span class="widget-status status-info">Available</span>
+                        </div>
+                        <h3>Teacher Management</h3>
+                        <p class="widget-description">Track teacher availability and performance.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>42</strong>
+                            <span>Total Teachers</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Active Teachers</span><strong>35</strong></div>
+                            <div><span>Teaching Now</span><strong>06</strong></div>
+                            <div><span>Pending Approval</span><strong class="text-warning">03</strong></div>
+                        </div>
+
+                        <a href="../teacher-management/teacher-management.html" class="widget-link">
+                            View Teacher Management <span>→</span>
+                        </a>
+                    </article>
+
+
+                    <!-- STAFF & DEPARTMENTS -->
+                    <article class="dashboard-widget">
+                        <div class="widget-top">
+                            <div class="widget-icon purple">♧</div>
+                            <span class="widget-status status-info">Updated</span>
+                        </div>
+                        <h3>Staff & Departments</h3>
+                        <p class="widget-description">Overview of internal staff and departments.</p>
+
+                        <div class="widget-primary-metric">
+                            <strong>26</strong>
+                            <span>Total Staff</span>
+                        </div>
+
+                        <div class="widget-details">
+                            <div><span>Active Staff</span><strong>24</strong></div>
+                            <div><span>Departments</span><strong>05</strong></div>
+                            <div><span>Pending Approvals</span><strong class="text-warning">02</strong></div>
+                        </div>
+
+                        <a href="../staff-departments/staff-departments.html" class="widget-link">
+                            View Staff & Departments <span>→</span>
+                        </a>
+                    </article>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

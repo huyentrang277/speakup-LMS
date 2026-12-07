@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/schedules.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item" active>
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content schedules-page">
+
+            <!-- PAGE HEADER -->
+            <section class="page-header schedule-header">
+                <div>
+                    <div class="breadcrumb">
+                        <span>Workspace</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span>Academic Operations</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <strong>Schedules</strong>
+                    </div>
+                    <h1>Schedules</h1>
+                    <p>Manage class schedules, teacher availability and upcoming sessions.</p>
+                </div>
+
+                <div class="schedule-header-actions">
+                    <button class="btn btn-outline" id="checkAvailabilityBtn">
+                        <i class="fa-regular fa-clock"></i>
+                        Check Availability
+                    </button>
+                    <button class="btn btn-primary" id="createSessionBtn">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Session
+                    </button>
+                </div>
+            </section>
+
+
+            <!-- SUMMARY CARDS -->
+            <section class="schedule-summary">
+
+                <div class="schedule-stat-card">
+                    <div class="schedule-stat-top">
+                        <span>Today's Classes</span>
+                        <div class="stat-icon blue">
+                            <i class="fa-regular fa-calendar-days"></i>
+                        </div>
+                    </div>
+                    <h2>24</h2>
+                    <div class="stat-description">
+                        <span class="stat-positive">6 completed</span>
+                        <span>· 3 ongoing</span>
+                    </div>
+                </div>
+
+                <div class="schedule-stat-card">
+                    <div class="schedule-stat-top">
+                        <span>Upcoming Sessions</span>
+                        <div class="stat-icon light-blue">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                    </div>
+                    <h2>18</h2>
+                    <div class="stat-description">
+                        <span>Scheduled for today</span>
+                    </div>
+                </div>
+
+                <div class="schedule-stat-card">
+                    <div class="schedule-stat-top">
+                        <span>Available Teachers</span>
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                    </div>
+                    <h2>12</h2>
+                    <div class="stat-description">
+                        <span>Out of 20 teachers</span>
+                    </div>
+                </div>
+
+                <div class="schedule-stat-card conflict-stat">
+                    <div class="schedule-stat-top">
+                        <span>Schedule Conflicts</span>
+                        <div class="stat-icon red">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                    </div>
+                    <h2>3</h2>
+                    <div class="stat-description">
+                        <span class="stat-danger">Require attention</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- CALENDAR SECTION -->
+            <section class="schedule-calendar-section">
+
+                <div class="schedule-section-header">
+                    <div>
+                        <h2>Class Schedule</h2>
+                        <p>View and manage all scheduled classes.</p>
+                    </div>
+
+                    <div class="calendar-header-actions">
+                        <button class="btn btn-outline" id="todayBtn">
+                            Today
+                        </button>
+
+                        <div class="calendar-view-switch">
+                            <button class="view-btn active" data-view="day">Day</button>
+                            <button class="view-btn" data-view="week">Week</button>
+                            <button class="view-btn" data-view="month">Month</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- CALENDAR TOOLBAR -->
+                <div class="calendar-toolbar">
+
+                    <div class="calendar-date-navigation">
+                        <button class="calendar-nav-btn" id="prevDate">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+
+                        <h3 id="calendarTitle">December 08, 2026</h3>
+
+                        <button class="calendar-nav-btn" id="nextDate">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="calendar-filters">
+
+                        <div class="filter-item">
+                            <i class="fa-solid fa-user"></i>
+                            <select id="teacherFilter">
+                                <option value="">All Teachers</option>
+                                <option>Sarah Johnson</option>
+                                <option>Michael Lee</option>
+                                <option>Emma Wilson</option>
+                                <option>David Chen</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-item">
+                            <i class="fa-solid fa-user-graduate"></i>
+                            <select id="studentFilter">
+                                <option value="">All Students</option>
+                                <option>John Smith</option>
+                                <option>Emily Brown</option>
+                                <option>James Wilson</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-item">
+                            <i class="fa-solid fa-book-open"></i>
+                            <select id="courseFilter">
+                                <option value="">All Courses</option>
+                                <option>English Communication</option>
+                                <option>Business English</option>
+                                <option>English for Kids</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-item">
+                            <i class="fa-solid fa-chalkboard"></i>
+                            <select id="classFilter">
+                                <option value="">All Classes</option>
+                                <option>ENG-A01</option>
+                                <option>BUS-B02</option>
+                                <option>KID-A01</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-item">
+                            <i class="fa-solid fa-filter"></i>
+                            <select id="statusFilter">
+                                <option value="">All Status</option>
+                                <option>Upcoming</option>
+                                <option>Ongoing</option>
+                                <option>Completed</option>
+                                <option>Cancelled</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- CALENDAR LEGEND -->
+                <div class="calendar-legend">
+                    <span><i class="legend-dot completed"></i> Completed</span>
+                    <span><i class="legend-dot ongoing"></i> Ongoing</span>
+                    <span><i class="legend-dot upcoming"></i> Upcoming</span>
+                    <span><i class="legend-dot cancelled"></i> Cancelled</span>
+                    <span><i class="legend-dot rescheduled"></i> Rescheduled</span>
+                </div>
+
+
+                <!-- DAY VIEW -->
+                <div class="calendar-view-content day-view" id="dayView">
+
+                    <div class="calendar-day-heading">
+                        <div>
+                            <h3>Tuesday, December 08</h3>
+                            <span>24 classes scheduled today</span>
+                        </div>
+                    </div>
+
+                    <div class="day-calendar">
+
+                        <div class="time-slot">
+                            <span class="time-label">08:00 AM</span>
+                            <div class="time-content">
+                                <div class="schedule-event completed-event">
+                                    <div class="event-time">08:00 – 09:00</div>
+                                    <div class="event-details">
+                                        <h4>English Communication A1</h4>
+                                        <span><i class="fa-solid fa-user"></i> Sarah Johnson</span>
+                                        <span><i class="fa-solid fa-users"></i> 8 Students</span>
+                                    </div>
+                                    <span class="event-status completed-status">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="time-slot">
+                            <span class="time-label">09:00 AM</span>
+                            <div class="time-content">
+                                <div class="schedule-event ongoing-event">
+                                    <div class="event-time">09:30 – 10:30</div>
+                                    <div class="event-details">
+                                        <h4>Business Communication</h4>
+                                        <span><i class="fa-solid fa-user"></i> Michael Lee</span>
+                                        <span><i class="fa-solid fa-users"></i> 6 Students</span>
+                                    </div>
+                                    <span class="event-status ongoing-status">Ongoing</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="time-slot">
+                            <span class="time-label">10:00 AM</span>
+                            <div class="time-content">
+                                <div class="schedule-event upcoming-event">
+                                    <div class="event-time">11:00 – 12:00</div>
+                                    <div class="event-details">
+                                        <h4>English for Kids</h4>
+                                        <span><i class="fa-solid fa-user"></i> Emma Wilson</span>
+                                        <span><i class="fa-solid fa-users"></i> 10 Students</span>
+                                    </div>
+                                    <span class="event-status upcoming-status">Upcoming</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="time-slot">
+                            <span class="time-label">12:00 PM</span>
+                            <div class="time-content">
+                                <div class="schedule-event upcoming-event">
+                                    <div class="event-time">01:00 – 02:00</div>
+                                    <div class="event-details">
+                                        <h4>Speaking Practice B1</h4>
+                                        <span><i class="fa-solid fa-user"></i> David Chen</span>
+                                        <span><i class="fa-solid fa-users"></i> 5 Students</span>
+                                    </div>
+                                    <span class="event-status upcoming-status">Upcoming</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="time-slot">
+                            <span class="time-label">02:00 PM</span>
+                            <div class="time-content">
+                                <div class="schedule-event upcoming-event">
+                                    <div class="event-time">03:00 – 04:00</div>
+                                    <div class="event-details">
+                                        <h4>Business English B2</h4>
+                                        <span><i class="fa-solid fa-user"></i> Sarah Johnson</span>
+                                        <span><i class="fa-solid fa-users"></i> 7 Students</span>
+                                    </div>
+                                    <span class="event-status upcoming-status">Upcoming</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="time-slot">
+                            <span class="time-label">04:00 PM</span>
+                            <div class="time-content">
+                                <div class="schedule-event upcoming-event">
+                                    <div class="event-time">07:00 – 08:00 PM</div>
+                                    <div class="event-details">
+                                        <h4>Daily Conversation</h4>
+                                        <span><i class="fa-solid fa-user"></i> Emma Wilson</span>
+                                        <span><i class="fa-solid fa-users"></i> 4 Students</span>
+                                    </div>
+                                    <span class="event-status upcoming-status">Upcoming</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- WEEK VIEW -->
+                <div class="calendar-view-content week-view" id="weekView" hidden>
+
+                    <div class="week-calendar">
+
+                        <div class="week-grid-header">
+                            <div class="week-time-column"></div>
+                            <div>MON <strong>07</strong></div>
+                            <div>TUE <strong>08</strong></div>
+                            <div>WED <strong>09</strong></div>
+                            <div>THU <strong>10</strong></div>
+                            <div>FRI <strong>11</strong></div>
+                            <div>SAT <strong>12</strong></div>
+                            <div>SUN <strong>13</strong></div>
+                        </div>
+
+                        <div class="week-grid-body">
+
+                            <div class="week-time-column">
+                                <span>08:00</span>
+                                <span>09:00</span>
+                                <span>10:00</span>
+                                <span>11:00</span>
+                                <span>12:00</span>
+                                <span>13:00</span>
+                                <span>14:00</span>
+                                <span>15:00</span>
+                                <span>16:00</span>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event blue-event" style="top:0%;height:11%;">
+                                    English A1
+                                </div>
+                                <div class="week-event green-event" style="top:55%;height:11%;">
+                                    Speaking B1
+                                </div>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event blue-event" style="top:11%;height:11%;">
+                                    Business
+                                </div>
+                                <div class="week-event orange-event" style="top:33%;height:11%;">
+                                    Kids Class
+                                </div>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event green-event" style="top:22%;height:11%;">
+                                    Conversation
+                                </div>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event blue-event" style="top:0%;height:11%;">
+                                    English A2
+                                </div>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event orange-event" style="top:44%;height:11%;">
+                                    Business B2
+                                </div>
+                            </div>
+
+                            <div class="week-day-column">
+                                <div class="week-event green-event" style="top:11%;height:11%;">
+                                    Speaking
+                                </div>
+                            </div>
+
+                            <div class="week-day-column"></div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- MONTH VIEW -->
+                <div class="calendar-view-content month-view" id="monthView" hidden>
+
+                    <div class="month-calendar">
+
+                        <div class="month-weekdays">
+                            <span>Monday</span>
+                            <span>Tuesday</span>
+                            <span>Wednesday</span>
+                            <span>Thursday</span>
+                            <span>Friday</span>
+                            <span>Saturday</span>
+                            <span>Sunday</span>
+                        </div>
+
+                        <div class="month-days">
+
+                            <div class="month-day"><span>30</span></div>
+                            <div class="month-day"><span>01</span></div>
+                            <div class="month-day"><span>02</span><small class="month-event blue-event">3 Classes</small></div>
+                            <div class="month-day"><span>03</span></div>
+                            <div class="month-day"><span>04</span><small class="month-event green-event">5 Classes</small></div>
+                            <div class="month-day"><span>05</span></div>
+                            <div class="month-day"><span>06</span></div>
+
+                            <div class="month-day"><span>07</span><small class="month-event blue-event">4 Classes</small></div>
+                            <div class="month-day today"><span>08</span><small class="month-event blue-event">24 Classes</small><small class="month-event orange-event">3 Conflicts</small></div>
+                            <div class="month-day"><span>09</span><small class="month-event green-event">6 Classes</small></div>
+                            <div class="month-day"><span>10</span></div>
+                            <div class="month-day"><span>11</span><small class="month-event blue-event">4 Classes</small></div>
+                            <div class="month-day"><span>12</span></div>
+                            <div class="month-day"><span>13</span></div>
+
+                            <div class="month-day"><span>14</span></div>
+                            <div class="month-day"><span>15</span><small class="month-event blue-event">8 Classes</small></div>
+                            <div class="month-day"><span>16</span></div>
+                            <div class="month-day"><span>17</span><small class="month-event green-event">5 Classes</small></div>
+                            <div class="month-day"><span>18</span></div>
+                            <div class="month-day"><span>19</span></div>
+                            <div class="month-day"><span>20</span></div>
+
+                            <div class="month-day"><span>21</span><small class="month-event blue-event">6 Classes</small></div>
+                            <div class="month-day"><span>22</span></div>
+                            <div class="month-day"><span>23</span></div>
+                            <div class="month-day"><span>24</span><small class="month-event orange-event">2 Classes</small></div>
+                            <div class="month-day"><span>25</span></div>
+                            <div class="month-day"><span>26</span></div>
+                            <div class="month-day"><span>27</span></div>
+
+                            <div class="month-day"><span>28</span></div>
+                            <div class="month-day"><span>29</span><small class="month-event blue-event">4 Classes</small></div>
+                            <div class="month-day"><span>30</span></div>
+                            <div class="month-day"><span>31</span></div>
+                            <div class="month-day muted-day"><span>01</span></div>
+                            <div class="month-day muted-day"><span>02</span></div>
+                            <div class="month-day muted-day"><span>03</span></div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM CONTENT -->
+            <section class="schedule-bottom-grid">
+
+                <!-- UPCOMING SESSIONS -->
+                <div class="schedule-panel upcoming-panel">
+
+                    <div class="schedule-panel-header">
+                        <div>
+                            <h2>Upcoming Sessions</h2>
+                            <p>Next scheduled classes.</p>
+                        </div>
+                        <a href="#">View All</a>
+                    </div>
+
+                    <div class="upcoming-session-list">
+
+                        <div class="upcoming-session-item">
+                            <div class="session-date">
+                                <strong>08</strong>
+                                <span>DEC</span>
+                            </div>
+                            <div class="session-info">
+                                <h4>English Communication A2</h4>
+                                <span>09:00 – 10:00 AM · Sarah Johnson</span>
+                                <small>ENG-A01 · 8 Students</small>
+                            </div>
+                            <span class="event-status upcoming-status">Upcoming</span>
+                        </div>
+
+                        <div class="upcoming-session-item">
+                            <div class="session-date">
+                                <strong>08</strong>
+                                <span>DEC</span>
+                            </div>
+                            <div class="session-info">
+                                <h4>Business English B1</h4>
+                                <span>10:30 – 11:30 AM · Michael Lee</span>
+                                <small>BUS-B02 · 6 Students</small>
+                            </div>
+                            <span class="event-status upcoming-status">Upcoming</span>
+                        </div>
+
+                        <div class="upcoming-session-item">
+                            <div class="session-date">
+                                <strong>09</strong>
+                                <span>DEC</span>
+                            </div>
+                            <div class="session-info">
+                                <h4>English for Kids</h4>
+                                <span>08:00 – 09:00 AM · Emma Wilson</span>
+                                <small>KID-A01 · 10 Students</small>
+                            </div>
+                            <span class="event-status upcoming-status">Upcoming</span>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- SCHEDULE CONFLICTS -->
+                <div class="schedule-panel conflicts-panel">
+
+                    <div class="schedule-panel-header">
+                        <div>
+                            <h2>Schedule Conflicts</h2>
+                            <p>Issues requiring attention.</p>
+                        </div>
+                        <span class="conflict-count">3 Issues</span>
+                    </div>
+
+                    <div class="conflict-list">
+
+                        <div class="conflict-item">
+                            <div class="conflict-icon">
+                                <i class="fa-solid fa-user-clock"></i>
+                            </div>
+                            <div class="conflict-info">
+                                <h4>Teacher Conflict</h4>
+                                <p>Sarah Johnson has two overlapping classes.</p>
+                                <span>09:00 – 10:00 / 09:30 – 10:30</span>
+                            </div>
+                            <button class="conflict-action" title="Review conflict">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="conflict-item">
+                            <div class="conflict-icon student-conflict-icon">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+                            <div class="conflict-info">
+                                <h4>Student Conflict</h4>
+                                <p>John Smith has two overlapping classes.</p>
+                                <span>02:00 – 03:00 / 02:30 – 03:30</span>
+                            </div>
+                            <button class="conflict-action" title="Review conflict">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="conflict-item">
+                            <div class="conflict-icon">
+                                <i class="fa-solid fa-user-clock"></i>
+                            </div>
+                            <div class="conflict-info">
+                                <h4>Teacher Conflict</h4>
+                                <p>Michael Lee has overlapping teaching sessions.</p>
+                                <span>04:00 – 05:00 / 04:30 – 05:30</span>
+                            </div>
+                            <button class="conflict-action" title="Review conflict">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+    </div>
+
+</div>
+
+</body>
+</html>

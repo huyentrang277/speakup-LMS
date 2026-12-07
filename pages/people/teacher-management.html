@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/teachers.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item" active>
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content teacher-page">
+
+            <!-- Page Header -->
+            <section class="teacher-page-header">
+                <div>
+                    <div class="teacher-breadcrumb">People Management / Teacher Management</div>
+                    <h1>Teacher Management</h1>
+                    <p>Manage teacher profiles, qualifications, availability and teaching performance.</p>
+                </div>
+
+                <div class="teacher-header-actions">
+                    <button class="teacher-btn teacher-btn-outline">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export
+                    </button>
+                    <button class="teacher-btn teacher-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Teacher
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="teacher-summary-grid">
+
+                <article class="teacher-summary-card">
+                    <div class="teacher-summary-icon blue">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div class="teacher-summary-info">
+                        <span>Total Teachers</span>
+                        <strong>128</strong>
+                        <small>Registered teachers</small>
+                    </div>
+                </article>
+
+                <article class="teacher-summary-card">
+                    <div class="teacher-summary-icon green">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <div class="teacher-summary-info">
+                        <span>Active Teachers</span>
+                        <strong>96</strong>
+                        <small>Currently available for classes</small>
+                    </div>
+                </article>
+
+                <article class="teacher-summary-card">
+                    <div class="teacher-summary-icon purple">
+                        <i class="fa-solid fa-person-chalkboard"></i>
+                    </div>
+                    <div class="teacher-summary-info">
+                        <span>Teaching Now</span>
+                        <strong>18</strong>
+                        <small>Currently conducting lessons</small>
+                    </div>
+                </article>
+
+                <article class="teacher-summary-card">
+                    <div class="teacher-summary-icon orange">
+                        <i class="fa-solid fa-user-clock"></i>
+                    </div>
+                    <div class="teacher-summary-info">
+                        <span>Pending Approval</span>
+                        <strong>08</strong>
+                        <small>Waiting for verification</small>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Teacher Directory -->
+            <section class="teacher-panel">
+                <div class="teacher-section-heading">
+                    <div>
+                        <h2>Teacher Directory</h2>
+                        <p>View and manage registered teachers and their teaching information.</p>
+                    </div>
+                    <button class="teacher-btn teacher-btn-outline">
+                        <i class="fa-solid fa-filter"></i>
+                        More Filters
+                    </button>
+                </div>
+
+                <div class="teacher-filter-bar">
+                    <div class="teacher-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search teacher name or ID...">
+                    </div>
+
+                    <select>
+                        <option>All Specializations</option>
+                        <option>English Communication</option>
+                        <option>Business English</option>
+                        <option>IELTS Speaking</option>
+                        <option>Kids English</option>
+                    </select>
+
+                    <select>
+                        <option>All Age Groups</option>
+                        <option>Kids</option>
+                        <option>Teenagers</option>
+                        <option>Adults</option>
+                        <option>All Ages</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Inactive</option>
+                        <option>Pending Approval</option>
+                        <option>Suspended</option>
+                    </select>
+                </div>
+
+                <div class="teacher-table-wrapper">
+                    <table class="teacher-table">
+                        <thead>
+                            <tr>
+                                <th>Teacher</th>
+                                <th>Specialization</th>
+                                <th>Courses</th>
+                                <th>Age Group</th>
+                                <th>Availability</th>
+                                <th>Acceptance Rate</th>
+                                <th>Completion Rate</th>
+                                <th>Quality Rating</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="teacher-identity">
+                                        <div class="teacher-avatar avatar-blue">EM</div>
+                                        <div>
+                                            <strong>Emily Morgan</strong>
+                                            <span>TC001 · Native Teacher</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td>5 Courses</td>
+                                <td>Adults, Teens</td>
+                                <td><span class="availability available">Available</span></td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>92%</strong>
+                                        <div class="teacher-mini-track"><span style="width:92%"></span></div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>98%</strong>
+                                        <div class="teacher-mini-track"><span style="width:98%"></span></div>
+                                    </div>
+                                </td>
+                                <td><span class="quality-score">4.9 <i class="fa-solid fa-star"></i></span></td>
+                                <td><span class="teacher-status active">Active</span></td>
+                                <td><button class="teacher-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="teacher-identity">
+                                        <div class="teacher-avatar avatar-purple">DL</div>
+                                        <div>
+                                            <strong>David Lee</strong>
+                                            <span>TC002 · Senior Teacher</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Business English</td>
+                                <td>4 Courses</td>
+                                <td>Adults</td>
+                                <td><span class="availability busy">Busy</span></td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>85%</strong>
+                                        <div class="teacher-mini-track"><span style="width:85%"></span></div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>95%</strong>
+                                        <div class="teacher-mini-track"><span style="width:95%"></span></div>
+                                    </div>
+                                </td>
+                                <td><span class="quality-score">4.8 <i class="fa-solid fa-star"></i></span></td>
+                                <td><span class="teacher-status active">Active</span></td>
+                                <td><button class="teacher-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="teacher-identity">
+                                        <div class="teacher-avatar avatar-orange">SW</div>
+                                        <div>
+                                            <strong>Sarah Wilson</strong>
+                                            <span>TC003 · Part-time Teacher</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Kids English</td>
+                                <td>3 Courses</td>
+                                <td>Kids</td>
+                                <td><span class="availability available">Available</span></td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>88%</strong>
+                                        <div class="teacher-mini-track"><span style="width:88%"></span></div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>91%</strong>
+                                        <div class="teacher-mini-track"><span style="width:91%"></span></div>
+                                    </div>
+                                </td>
+                                <td><span class="quality-score">4.7 <i class="fa-solid fa-star"></i></span></td>
+                                <td><span class="teacher-status active">Active</span></td>
+                                <td><button class="teacher-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="teacher-identity">
+                                        <div class="teacher-avatar avatar-green">JM</div>
+                                        <div>
+                                            <strong>James Miller</strong>
+                                            <span>TC004 · Senior Teacher</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>IELTS Speaking</td>
+                                <td>6 Courses</td>
+                                <td>Teens, Adults</td>
+                                <td><span class="availability limited">Limited</span></td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>76%</strong>
+                                        <div class="teacher-mini-track"><span style="width:76%"></span></div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="teacher-rate">
+                                        <strong>82%</strong>
+                                        <div class="teacher-mini-track"><span style="width:82%"></span></div>
+                                    </div>
+                                </td>
+                                <td><span class="quality-score">4.2 <i class="fa-solid fa-star"></i></span></td>
+                                <td><span class="teacher-status active">Active</span></td>
+                                <td><button class="teacher-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="teacher-identity">
+                                        <div class="teacher-avatar avatar-pink">OL</div>
+                                        <div>
+                                            <strong>Olivia Brown</strong>
+                                            <span>TC005 · New Applicant</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td>2 Courses</td>
+                                <td>Adults</td>
+                                <td><span class="availability unavailable">Not Set</span></td>
+                                <td><span class="empty-value">—</span></td>
+                                <td><span class="empty-value">—</span></td>
+                                <td><span class="empty-value">Not rated</span></td>
+                                <td><span class="teacher-status pending">Pending</span></td>
+                                <td><button class="teacher-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="teacher-table-footer">
+                    <span>Showing 1–5 of 128 teachers</span>
+                    <div class="teacher-pagination">
+                        <button disabled><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <span>...</span>
+                        <button>26</button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Teacher Profile -->
+            <section class="teacher-panel teacher-profile-section">
+                <div class="teacher-section-heading">
+                    <div>
+                        <h2>Teacher Profile</h2>
+                        <p>Detailed information and teaching records of the selected teacher.</p>
+                    </div>
+                    <div class="teacher-profile-actions">
+                        <button class="teacher-btn teacher-btn-outline">
+                            <i class="fa-solid fa-pen"></i>
+                            Edit Profile
+                        </button>
+                        <button class="teacher-btn teacher-btn-primary">
+                            <i class="fa-solid fa-eye"></i>
+                            View Full Profile
+                        </button>
+                    </div>
+                </div>
+
+                <div class="teacher-profile-top">
+                    <div class="teacher-profile-person">
+                        <div class="teacher-profile-avatar">EM</div>
+                        <div>
+                            <h3>Emily Morgan</h3>
+                            <p>Teacher ID: TC001 · Native Teacher</p>
+                            <div class="teacher-profile-tags">
+                                <span class="teacher-status active">Active</span>
+                                <span class="profile-tag">English Communication</span>
+                                <span class="profile-tag">Adults · Teenagers</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teacher-profile-meta">
+                        <div>
+                            <span>Email Address</span>
+                            <strong>emily.morgan@example.com</strong>
+                        </div>
+                        <div>
+                            <span>Phone Number</span>
+                            <strong>+84 912 345 678</strong>
+                        </div>
+                        <div>
+                            <span>Joined Date</span>
+                            <strong>12 Mar 2024</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Tabs -->
+                <nav class="teacher-profile-tabs">
+                    <button class="selected">Personal Information</button>
+                    <button>Qualifications</button>
+                    <button>Teaching Skills</button>
+                    <button>Course Assignment</button>
+                    <button>Teaching Schedule</button>
+                    <button>Class History</button>
+                    <button>Performance</button>
+                    <button>Evaluation</button>
+                    <button>Payment Information</button>
+                </nav>
+
+                <!-- Personal Information Tab Content -->
+                <div class="teacher-tab-content">
+                    <div class="teacher-detail-heading">
+                        <h3>Personal Information</h3>
+                        <span>Last updated: 08 Dec 2026</span>
+                    </div>
+
+                    <div class="teacher-information-grid">
+                        <div class="teacher-info-item">
+                            <span>Full Name</span>
+                            <strong>Emily Morgan</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Date of Birth</span>
+                            <strong>15 June 1992</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Gender</span>
+                            <strong>Female</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Nationality</span>
+                            <strong>United States</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Country of Residence</span>
+                            <strong>Vietnam</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Work Type</span>
+                            <strong>Full-time</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Teaching Experience</span>
+                            <strong>6 Years</strong>
+                        </div>
+                        <div class="teacher-info-item">
+                            <span>Preferred Teaching Mode</span>
+                            <strong>1:1 and Group Classes</strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Performance Overview -->
+            <section class="teacher-panel">
+                <div class="teacher-section-heading">
+                    <div>
+                        <h2>Performance Overview</h2>
+                        <p>Key performance indicators used for teacher evaluation and Class Dispatch recommendations.</p>
+                    </div>
+                    <select class="teacher-period-select">
+                        <option>Last 6 Months</option>
+                        <option>Last 3 Months</option>
+                        <option>This Year</option>
+                        <option>All Time</option>
+                    </select>
+                </div>
+
+                <div class="teacher-performance-grid">
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Acceptance Rate</span>
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <strong>92%</strong>
+                        <div class="performance-track"><span style="width:92%"></span></div>
+                        <small>Accepted invitations / Total invitations</small>
+                    </article>
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Completion Rate</span>
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <strong>98%</strong>
+                        <div class="performance-track"><span style="width:98%"></span></div>
+                        <small>Completed classes / Accepted classes</small>
+                    </article>
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Attendance Compliance</span>
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <strong>96%</strong>
+                        <div class="performance-track"><span style="width:96%"></span></div>
+                        <small>Sessions attended as scheduled</small>
+                    </article>
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Student Feedback</span>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <strong>4.9/5</strong>
+                        <div class="performance-track"><span style="width:98%"></span></div>
+                        <small>Average student satisfaction rating</small>
+                    </article>
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Academic Quality</span>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <strong>94%</strong>
+                        <div class="performance-track"><span style="width:94%"></span></div>
+                        <small>Average academic evaluation score</small>
+                    </article>
+
+                    <article class="teacher-performance-card">
+                        <div class="performance-card-heading">
+                            <span>Class Cancellation Rate</span>
+                            <i class="fa-solid fa-calendar-xmark"></i>
+                        </div>
+                        <strong>2%</strong>
+                        <div class="performance-track cancellation-track"><span style="width:2%"></span></div>
+                        <small>Cancelled classes / Scheduled classes</small>
+                    </article>
+
+                </div>
+
+                <div class="teacher-dispatch-note">
+                    <div class="dispatch-note-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <div>
+                        <strong>Class Dispatch Recommendation</strong>
+                        <p>Teacher performance, course specialization, age group suitability and schedule availability can be combined to recommend suitable teachers for new classes.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

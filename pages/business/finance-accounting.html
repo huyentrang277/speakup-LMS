@@ -1,0 +1,723 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/reports-analytics.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item" active>
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content reports-page">
+
+            <!-- PAGE HEADER -->
+            <section class="reports-heading">
+                <div>
+                    <div class="reports-breadcrumb">Workspace / Reports & Analytics</div>
+                    <h1>Reports & Analytics</h1>
+                    <p>Monitor performance and analyze business insights across SpeakUp LMS.</p>
+                </div>
+
+                <div class="reports-heading-actions">
+                    <button class="report-btn report-btn-outline" type="button">
+                        <span>↓</span> Export Excel
+                    </button>
+                    <button class="report-btn report-btn-primary" type="button">
+                        <span>↓</span> Export PDF
+                    </button>
+                </div>
+            </section>
+
+            <!-- FILTER PANEL -->
+            <section class="reports-filter-panel">
+                <div class="reports-filter-title">
+                    <div>
+                        <h2>Report Filters</h2>
+                        <p>Choose filters to customize your reports.</p>
+                    </div>
+                    <button class="report-reset-btn" type="button">Reset Filters</button>
+                </div>
+
+                <div class="reports-filter-grid">
+
+                    <div class="report-filter-field">
+                        <label for="report-period">Date Range</label>
+                        <select id="report-period">
+                            <option>This Month</option>
+                            <option>Today</option>
+                            <option>This Week</option>
+                            <option>This Quarter</option>
+                            <option>This Year</option>
+                            <option>Custom Range</option>
+                        </select>
+                    </div>
+
+                    <div class="report-filter-field">
+                        <label for="report-course">Course</label>
+                        <select id="report-course">
+                            <option>All Courses</option>
+                            <option>Business Communication</option>
+                            <option>English Speaking</option>
+                            <option>Public Speaking</option>
+                            <option>Daily Communication</option>
+                        </select>
+                    </div>
+
+                    <div class="report-filter-field">
+                        <label for="report-teacher">Teacher</label>
+                        <select id="report-teacher">
+                            <option>All Teachers</option>
+                            <option>Emily Johnson</option>
+                            <option>Michael Brown</option>
+                            <option>Sarah Wilson</option>
+                        </select>
+                    </div>
+
+                    <div class="report-filter-field">
+                        <label for="report-class">Class</label>
+                        <select id="report-class">
+                            <option>All Classes</option>
+                            <option>BUS-001</option>
+                            <option>ENG-002</option>
+                            <option>COM-003</option>
+                        </select>
+                    </div>
+
+                    <div class="report-filter-field">
+                        <label for="report-comparison">Compare With</label>
+                        <select id="report-comparison">
+                            <option>Previous Period</option>
+                            <option>Same Period Last Year</option>
+                            <option>No Comparison</option>
+                        </select>
+                    </div>
+
+                    <div class="report-filter-action">
+                        <button class="report-btn report-btn-primary" type="button">
+                            Apply Filters
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- OVERVIEW -->
+            <section class="reports-section">
+                <div class="reports-section-heading">
+                    <div>
+                        <h2>System Overview</h2>
+                        <p>Key performance indicators across all departments.</p>
+                    </div>
+                    <span class="report-period-label">This Month</span>
+                </div>
+
+                <div class="reports-kpi-grid">
+
+                    <article class="report-kpi-card">
+                        <div class="report-kpi-top">
+                            <span class="report-kpi-label">Total Students</span>
+                            <span class="report-kpi-icon blue">ST</span>
+                        </div>
+                        <div class="report-kpi-value">1,248</div>
+                        <div class="report-kpi-footer">
+                            <span class="report-trend positive">↑ 8.4%</span>
+                            <span>vs previous period</span>
+                        </div>
+                    </article>
+
+                    <article class="report-kpi-card">
+                        <div class="report-kpi-top">
+                            <span class="report-kpi-label">Active Classes</span>
+                            <span class="report-kpi-icon purple">CL</span>
+                        </div>
+                        <div class="report-kpi-value">86</div>
+                        <div class="report-kpi-footer">
+                            <span class="report-trend positive">↑ 5.2%</span>
+                            <span>vs previous period</span>
+                        </div>
+                    </article>
+
+                    <article class="report-kpi-card">
+                        <div class="report-kpi-top">
+                            <span class="report-kpi-label">Course Completion</span>
+                            <span class="report-kpi-icon green">CP</span>
+                        </div>
+                        <div class="report-kpi-value">82.5%</div>
+                        <div class="report-kpi-footer">
+                            <span class="report-trend positive">↑ 3.6%</span>
+                            <span>vs previous period</span>
+                        </div>
+                    </article>
+
+                    <article class="report-kpi-card">
+                        <div class="report-kpi-top">
+                            <span class="report-kpi-label">Total Revenue</span>
+                            <span class="report-kpi-icon orange">₫</span>
+                        </div>
+                        <div class="report-kpi-value">₫485M</div>
+                        <div class="report-kpi-footer">
+                            <span class="report-trend positive">↑ 12.8%</span>
+                            <span>vs previous period</span>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- PERFORMANCE OVERVIEW -->
+            <section class="reports-section">
+                <div class="reports-section-heading">
+                    <div>
+                        <h2>Performance Overview</h2>
+                        <p>Track student and class growth over time.</p>
+                    </div>
+                    <select class="report-chart-select">
+                        <option>Last 6 Months</option>
+                        <option>Last 12 Months</option>
+                        <option>This Year</option>
+                    </select>
+                </div>
+
+                <div class="report-chart-card">
+                    <div class="report-chart-legend">
+                        <span><i class="legend-dot students-dot"></i> Students</span>
+                        <span><i class="legend-dot classes-dot"></i> Classes</span>
+                    </div>
+
+                    <div class="report-chart">
+                        <div class="chart-y-labels">
+                            <span>1,500</span>
+                            <span>1,200</span>
+                            <span>900</span>
+                            <span>600</span>
+                            <span>300</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="chart-main">
+                            <div class="chart-grid-lines">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span><span></span>
+                            </div>
+
+                            <div class="chart-columns">
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:48%"></div>
+                                        <div class="chart-bar classes-bar" style="height:32%"></div>
+                                    </div>
+                                    <span>Jul</span>
+                                </div>
+
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:53%"></div>
+                                        <div class="chart-bar classes-bar" style="height:37%"></div>
+                                    </div>
+                                    <span>Aug</span>
+                                </div>
+
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:59%"></div>
+                                        <div class="chart-bar classes-bar" style="height:42%"></div>
+                                    </div>
+                                    <span>Sep</span>
+                                </div>
+
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:65%"></div>
+                                        <div class="chart-bar classes-bar" style="height:47%"></div>
+                                    </div>
+                                    <span>Oct</span>
+                                </div>
+
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:74%"></div>
+                                        <div class="chart-bar classes-bar" style="height:53%"></div>
+                                    </div>
+                                    <span>Nov</span>
+                                </div>
+
+                                <div class="chart-column-group">
+                                    <div class="chart-bars">
+                                        <div class="chart-bar students-bar" style="height:88%"></div>
+                                        <div class="chart-bar classes-bar" style="height:61%"></div>
+                                    </div>
+                                    <span>Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REPORT CATEGORIES -->
+            <section class="reports-section">
+                <div class="reports-section-heading">
+                    <div>
+                        <h2>Report Categories</h2>
+                        <p>Explore detailed reports by department and business area.</p>
+                    </div>
+                </div>
+
+                <div class="report-category-grid">
+
+                    <!-- ACADEMIC -->
+                    <article class="report-category-card">
+                        <div class="report-category-header">
+                            <div class="report-category-icon academic-icon">AC</div>
+                            <div>
+                                <h3>Academic Reports</h3>
+                                <p>Learning performance and class quality.</p>
+                            </div>
+                        </div>
+
+                        <div class="report-link-list">
+                            <a href="#" class="report-link-item">
+                                <span>Class Progress Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Course Completion Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Attendance Report</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+
+                        <div class="report-category-footer">
+                            <span>3 Reports</span>
+                            <a href="#">View all reports →</a>
+                        </div>
+                    </article>
+
+                    <!-- TEACHER -->
+                    <article class="report-category-card">
+                        <div class="report-category-header">
+                            <div class="report-category-icon teacher-icon">TE</div>
+                            <div>
+                                <h3>Teacher Reports</h3>
+                                <p>Teaching performance and workload.</p>
+                            </div>
+                        </div>
+
+                        <div class="report-link-list">
+                            <a href="#" class="report-link-item">
+                                <span>Teacher Performance</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Class Acceptance Rate</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Teaching Hours Report</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+
+                        <div class="report-category-footer">
+                            <span>3 Reports</span>
+                            <a href="#">View all reports →</a>
+                        </div>
+                    </article>
+
+                    <!-- STUDENT -->
+                    <article class="report-category-card">
+                        <div class="report-category-header">
+                            <div class="report-category-icon student-icon">ST</div>
+                            <div>
+                                <h3>Student Reports</h3>
+                                <p>Enrollment and learning progress.</p>
+                            </div>
+                        </div>
+
+                        <div class="report-link-list">
+                            <a href="#" class="report-link-item">
+                                <span>Student Enrollment</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Student Retention</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Learning Progress</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+
+                        <div class="report-category-footer">
+                            <span>3 Reports</span>
+                            <a href="#">View all reports →</a>
+                        </div>
+                    </article>
+
+                    <!-- SALES -->
+                    <article class="report-category-card">
+                        <div class="report-category-header">
+                            <div class="report-category-icon sales-icon">SA</div>
+                            <div>
+                                <h3>Sales Reports</h3>
+                                <p>Lead conversion and course revenue.</p>
+                            </div>
+                        </div>
+
+                        <div class="report-link-list">
+                            <a href="#" class="report-link-item">
+                                <span>Lead Conversion Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Revenue by Course</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Enrollment Report</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+
+                        <div class="report-category-footer">
+                            <span>3 Reports</span>
+                            <a href="#">View all reports →</a>
+                        </div>
+                    </article>
+
+                    <!-- FINANCE -->
+                    <article class="report-category-card">
+                        <div class="report-category-header">
+                            <div class="report-category-icon finance-icon">FI</div>
+                            <div>
+                                <h3>Finance Reports</h3>
+                                <p>Revenue, expenses and payments.</p>
+                            </div>
+                        </div>
+
+                        <div class="report-link-list">
+                            <a href="#" class="report-link-item">
+                                <span>Revenue Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Expense Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Payroll Report</span>
+                                <span>→</span>
+                            </a>
+                            <a href="#" class="report-link-item">
+                                <span>Outstanding Payments</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+
+                        <div class="report-category-footer">
+                            <span>4 Reports</span>
+                            <a href="#">View all reports →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- RECENT REPORTS -->
+            <section class="reports-section">
+                <div class="reports-section-heading">
+                    <div>
+                        <h2>Report Summary</h2>
+                        <p>Quick access to key reports and their latest results.</p>
+                    </div>
+                    <button class="report-btn report-btn-outline" type="button">
+                        View All Reports
+                    </button>
+                </div>
+
+                <div class="report-table-wrapper">
+                    <table class="report-table">
+                        <thead>
+                            <tr>
+                                <th>Report Name</th>
+                                <th>Category</th>
+                                <th>Period</th>
+                                <th>Latest Result</th>
+                                <th>Change</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="report-table-name">Class Progress Report</div>
+                                    <small>Learning progress across active classes</small>
+                                </td>
+                                <td><span class="report-category-tag academic-tag">Academic</span></td>
+                                <td>Dec 2026</td>
+                                <td class="report-result">85.6%</td>
+                                <td><span class="report-trend positive">↑ 4.2%</span></td>
+                                <td><a href="#" class="report-view-link">View Report</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="report-table-name">Teacher Performance</div>
+                                    <small>Teacher quality and completion rate</small>
+                                </td>
+                                <td><span class="report-category-tag teacher-tag">Teacher</span></td>
+                                <td>Dec 2026</td>
+                                <td class="report-result">91.2%</td>
+                                <td><span class="report-trend positive">↑ 2.8%</span></td>
+                                <td><a href="#" class="report-view-link">View Report</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="report-table-name">Student Enrollment</div>
+                                    <small>New student enrollment statistics</small>
+                                </td>
+                                <td><span class="report-category-tag student-tag">Student</span></td>
+                                <td>Dec 2026</td>
+                                <td class="report-result">126 Students</td>
+                                <td><span class="report-trend positive">↑ 10.5%</span></td>
+                                <td><a href="#" class="report-view-link">View Report</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="report-table-name">Lead Conversion</div>
+                                    <small>Sales pipeline conversion performance</small>
+                                </td>
+                                <td><span class="report-category-tag sales-tag">Sales</span></td>
+                                <td>Dec 2026</td>
+                                <td class="report-result">24.8%</td>
+                                <td><span class="report-trend negative">↓ 1.3%</span></td>
+                                <td><a href="#" class="report-view-link">View Report</a></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="report-table-name">Revenue Report</div>
+                                    <small>Total collected revenue</small>
+                                </td>
+                                <td><span class="report-category-tag finance-tag">Finance</span></td>
+                                <td>Dec 2026</td>
+                                <td class="report-result">₫485M</td>
+                                <td><span class="report-trend positive">↑ 12.8%</span></td>
+                                <td><a href="#" class="report-view-link">View Report</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- REPORT NOTES -->
+            <section class="reports-note">
+                <div class="reports-note-icon">i</div>
+                <div>
+                    <h3>Data & Reporting Notes</h3>
+                    <p>
+                        Reports are generated from operational data across SpeakUp LMS.
+                        Teaching hours and teacher payroll should use confirmed teaching
+                        duration from Attendance & Evaluation, rather than scheduled class time.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</div>
+
+</body>
+</html>

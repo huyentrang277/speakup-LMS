@@ -1,0 +1,725 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/students.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item" active>
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content student-page">
+
+            <!-- PAGE HEADER -->
+            <section class="student-page-header">
+                <div>
+                    <div class="student-breadcrumb">
+                        Workspace <span>/</span> People Management <span>/</span> Student Management
+                    </div>
+                    <h1>Student Management</h1>
+                    <p>Manage student profiles, course enrollment and learning journeys.</p>
+                </div>
+
+                <div class="student-header-actions">
+                    <button class="student-btn student-btn-outline">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export Students
+                    </button>
+                    <button class="student-btn student-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Student
+                    </button>
+                </div>
+            </section>
+
+            <!-- SUMMARY CARDS -->
+            <section class="student-summary-grid">
+
+                <article class="student-summary-card">
+                    <div class="student-summary-top">
+                        <span>Total Students</span>
+                        <div class="student-summary-icon blue">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="student-summary-value">1,248</div>
+                    <div class="student-summary-note">
+                        <span class="student-trend positive">
+                            <i class="fa-solid fa-arrow-up"></i> 8.4%
+                        </span>
+                        vs. previous month
+                    </div>
+                </article>
+
+                <article class="student-summary-card">
+                    <div class="student-summary-top">
+                        <span>Active Students</span>
+                        <div class="student-summary-icon green">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                    </div>
+                    <div class="student-summary-value">986</div>
+                    <div class="student-summary-note">
+                        <span class="student-neutral">79% of total</span>
+                        currently learning
+                    </div>
+                </article>
+
+                <article class="student-summary-card">
+                    <div class="student-summary-top">
+                        <span>New Students</span>
+                        <div class="student-summary-icon purple">
+                            <i class="fa-solid fa-user-plus"></i>
+                        </div>
+                    </div>
+                    <div class="student-summary-value">86</div>
+                    <div class="student-summary-note">
+                        <span class="student-trend positive">
+                            <i class="fa-solid fa-arrow-up"></i> 12.5%
+                        </span>
+                        this month
+                    </div>
+                </article>
+
+                <article class="student-summary-card">
+                    <div class="student-summary-top">
+                        <span>Inactive Students</span>
+                        <div class="student-summary-icon orange">
+                            <i class="fa-solid fa-user-clock"></i>
+                        </div>
+                    </div>
+                    <div class="student-summary-value">262</div>
+                    <div class="student-summary-note">
+                        <span class="student-trend negative">21% of total</span>
+                        need follow-up
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- STUDENT DIRECTORY -->
+            <section class="student-panel">
+
+                <div class="student-section-header">
+                    <div>
+                        <h2>Student Directory</h2>
+                        <p>Search and manage all student records.</p>
+                    </div>
+                    <button class="student-btn student-btn-outline student-btn-small">
+                        <i class="fa-solid fa-sliders"></i>
+                        Manage Columns
+                    </button>
+                </div>
+
+                <!-- FILTER TOOLBAR -->
+                <div class="student-toolbar">
+                    <div class="student-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search by name, student ID or phone...">
+                    </div>
+
+                    <select>
+                        <option>All Statuses</option>
+                        <option>Active</option>
+                        <option>Inactive</option>
+                        <option>Suspended</option>
+                    </select>
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>English Communication</option>
+                        <option>Business Communication</option>
+                        <option>Daily Conversation</option>
+                    </select>
+
+                    <button class="student-btn student-btn-outline student-filter-btn">
+                        <i class="fa-solid fa-filter"></i>
+                        More Filters
+                    </button>
+                </div>
+
+                <!-- DIRECTORY TABLE -->
+                <div class="student-table-wrapper">
+                    <table class="student-table">
+                        <thead>
+                            <tr>
+                                <th>
+                                    <input type="checkbox" aria-label="Select all students">
+                                </th>
+                                <th>Student ID</th>
+                                <th>Full Name</th>
+                                <th>Age</th>
+                                <th>Parent / Guardian</th>
+                                <th>Enrolled Courses</th>
+                                <th>Active Classes</th>
+                                <th>Learning Progress</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox" aria-label="Select STU001"></td>
+                                <td><span class="student-id">STU001</span></td>
+                                <td>
+                                    <div class="student-identity">
+                                        <div class="student-avatar avatar-blue">AM</div>
+                                        <div>
+                                            <strong>Alex Morgan</strong>
+                                            <span>alex.morgan@email.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>16</td>
+                                <td>
+                                    <strong class="guardian-name">Sarah Morgan</strong>
+                                    <span class="guardian-phone">+84 912 345 678</span>
+                                </td>
+                                <td>2 Courses</td>
+                                <td>2 Classes</td>
+                                <td>
+                                    <div class="student-progress">
+                                        <strong>85%</strong>
+                                        <div class="student-progress-track">
+                                            <span class="progress-green" style="width:85%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-status active">Active</span></td>
+                                <td>
+                                    <button class="student-action-btn" title="View profile">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="student-action-btn" title="More actions">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><input type="checkbox" aria-label="Select STU002"></td>
+                                <td><span class="student-id">STU002</span></td>
+                                <td>
+                                    <div class="student-identity">
+                                        <div class="student-avatar avatar-purple">OL</div>
+                                        <div>
+                                            <strong>Olivia Lee</strong>
+                                            <span>olivia.lee@email.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>14</td>
+                                <td>
+                                    <strong class="guardian-name">David Lee</strong>
+                                    <span class="guardian-phone">+84 987 654 321</span>
+                                </td>
+                                <td>1 Course</td>
+                                <td>1 Class</td>
+                                <td>
+                                    <div class="student-progress">
+                                        <strong>65%</strong>
+                                        <div class="student-progress-track">
+                                            <span class="progress-orange" style="width:65%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-status active">Active</span></td>
+                                <td>
+                                    <button class="student-action-btn" title="View profile">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="student-action-btn" title="More actions">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><input type="checkbox" aria-label="Select STU003"></td>
+                                <td><span class="student-id">STU003</span></td>
+                                <td>
+                                    <div class="student-identity">
+                                        <div class="student-avatar avatar-green">JM</div>
+                                        <div>
+                                            <strong>James Miller</strong>
+                                            <span>james.miller@email.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>22</td>
+                                <td>
+                                    <strong class="guardian-name">Not Required</strong>
+                                    <span class="guardian-phone">Adult Student</span>
+                                </td>
+                                <td>3 Courses</td>
+                                <td>2 Classes</td>
+                                <td>
+                                    <div class="student-progress">
+                                        <strong>92%</strong>
+                                        <div class="student-progress-track">
+                                            <span class="progress-green" style="width:92%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-status active">Active</span></td>
+                                <td>
+                                    <button class="student-action-btn" title="View profile">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="student-action-btn" title="More actions">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><input type="checkbox" aria-label="Select STU004"></td>
+                                <td><span class="student-id">STU004</span></td>
+                                <td>
+                                    <div class="student-identity">
+                                        <div class="student-avatar avatar-orange">EM</div>
+                                        <div>
+                                            <strong>Emma Wilson</strong>
+                                            <span>emma.wilson@email.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>15</td>
+                                <td>
+                                    <strong class="guardian-name">Laura Wilson</strong>
+                                    <span class="guardian-phone">+84 903 456 789</span>
+                                </td>
+                                <td>1 Course</td>
+                                <td>0 Classes</td>
+                                <td>
+                                    <div class="student-progress">
+                                        <strong>35%</strong>
+                                        <div class="student-progress-track">
+                                            <span class="progress-orange" style="width:35%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-status inactive">Inactive</span></td>
+                                <td>
+                                    <button class="student-action-btn" title="View profile">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="student-action-btn" title="More actions">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><input type="checkbox" aria-label="Select STU005"></td>
+                                <td><span class="student-id">STU005</span></td>
+                                <td>
+                                    <div class="student-identity">
+                                        <div class="student-avatar avatar-gray">NB</div>
+                                        <div>
+                                            <strong>Noah Brown</strong>
+                                            <span>noah.brown@email.com</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>17</td>
+                                <td>
+                                    <strong class="guardian-name">Michael Brown</strong>
+                                    <span class="guardian-phone">+84 905 222 333</span>
+                                </td>
+                                <td>2 Courses</td>
+                                <td>0 Classes</td>
+                                <td>
+                                    <div class="student-progress">
+                                        <strong>48%</strong>
+                                        <div class="student-progress-track">
+                                            <span class="progress-orange" style="width:48%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="student-status suspended">Suspended</span></td>
+                                <td>
+                                    <button class="student-action-btn" title="View profile">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="student-action-btn" title="More actions">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="student-table-footer">
+                    <span>Showing 1–5 of 1,248 students</span>
+                    <div class="student-pagination">
+                        <button disabled><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <span>...</span>
+                        <button>250</button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- STUDENT PROFILE -->
+            <section class="student-panel student-profile-panel">
+
+                <div class="student-section-header">
+                    <div>
+                        <h2>Student Profile</h2>
+                        <p>View personal information and track the student's learning journey.</p>
+                    </div>
+                    <div class="student-profile-actions">
+                        <button class="student-btn student-btn-outline student-btn-small">
+                            <i class="fa-solid fa-pen"></i>
+                            Edit Student
+                        </button>
+                        <button class="student-btn student-btn-primary student-btn-small">
+                            <i class="fa-solid fa-book-open"></i>
+                            Enroll in Course
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PROFILE OVERVIEW -->
+                <div class="student-profile-overview">
+
+                    <div class="student-profile-main">
+                        <div class="student-profile-avatar">AM</div>
+                        <div class="student-profile-info">
+                            <h3>Alex Morgan</h3>
+                            <span class="profile-student-id">Student ID: STU001</span>
+                            <div class="student-profile-tags">
+                                <span class="student-status active">Active</span>
+                                <span class="profile-age">16 years old</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="student-profile-stats">
+                        <div>
+                            <span>Enrolled Courses</span>
+                            <strong>2</strong>
+                        </div>
+                        <div>
+                            <span>Active Classes</span>
+                            <strong>2</strong>
+                        </div>
+                        <div>
+                            <span>Learning Progress</span>
+                            <strong>85%</strong>
+                        </div>
+                        <div>
+                            <span>Attendance Rate</span>
+                            <strong>94%</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PROFILE TABS -->
+                <div class="student-profile-tabs">
+                    <button class="student-tab active">Personal Information</button>
+                    <button class="student-tab">Parent / Guardian</button>
+                    <button class="student-tab">Course Enrollment</button>
+                    <button class="student-tab">Class History</button>
+                    <button class="student-tab">Attendance</button>
+                    <button class="student-tab">Assignments</button>
+                    <button class="student-tab">Learning Progress</button>
+                    <button class="student-tab">Evaluation</button>
+                    <button class="student-tab">Notes & Communication</button>
+                </div>
+
+                <!-- PROFILE TAB CONTENT: PERSONAL INFORMATION -->
+                <div class="student-tab-content">
+
+                    <div class="student-tab-heading">
+                        <div>
+                            <h3>Personal Information</h3>
+                            <p>Basic student information and contact details.</p>
+                        </div>
+                        <button class="student-btn student-btn-outline student-btn-small">
+                            <i class="fa-solid fa-pen"></i>
+                            Edit Information
+                        </button>
+                    </div>
+
+                    <div class="student-information-grid">
+
+                        <div class="student-info-item">
+                            <span>Full Name</span>
+                            <strong>Alex Morgan</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Student ID</span>
+                            <strong>STU001</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Date of Birth</span>
+                            <strong>15 March 2010</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Age</span>
+                            <strong>16 years old</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Gender</span>
+                            <strong>Male</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Email Address</span>
+                            <strong>alex.morgan@email.com</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Phone Number</span>
+                            <strong>+84 912 345 678</strong>
+                        </div>
+
+                        <div class="student-info-item">
+                            <span>Enrollment Date</span>
+                            <strong>12 August 2026</strong>
+                        </div>
+
+                        <div class="student-info-item full-width">
+                            <span>Address</span>
+                            <strong>Ba Dinh District, Hanoi, Vietnam</strong>
+                        </div>
+
+                    </div>
+
+                    <!-- QUICK ACTIONS -->
+                    <div class="student-quick-actions">
+                        <h3>Student Actions</h3>
+                        <div class="student-quick-action-grid">
+                            <button>
+                                <i class="fa-solid fa-user-pen"></i>
+                                Edit Student
+                            </button>
+                            <button>
+                                <i class="fa-solid fa-book-open"></i>
+                                Enroll in Course
+                            </button>
+                            <button>
+                                <i class="fa-solid fa-users"></i>
+                                Assign to Class
+                            </button>
+                            <button>
+                                <i class="fa-solid fa-right-left"></i>
+                                Transfer Class
+                            </button>
+                            <button class="suspend-action">
+                                <i class="fa-solid fa-user-slash"></i>
+                                Suspend Student
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

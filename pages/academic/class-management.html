@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/class-management.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item active">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content class-management-page">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+                <div>
+                    <h1>Class Management</h1>
+                    <p>Manage classes, teachers, students and learning activities.</p>
+                </div>
+
+                <div class="page-heading-actions">
+                    <button class="btn btn-outline">
+                        <i class="fa-solid fa-download"></i>
+                        Export
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Class
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="class-summary-grid">
+
+                <div class="class-summary-card">
+                    <div class="summary-icon blue">
+                        <i class="fa-solid fa-chalkboard"></i>
+                    </div>
+                    <div>
+                        <span>Total Classes</span>
+                        <h2>86</h2>
+                        <small>All registered classes</small>
+                    </div>
+                </div>
+
+                <div class="class-summary-card">
+                    <div class="summary-icon green">
+                        <i class="fa-solid fa-circle-play"></i>
+                    </div>
+                    <div>
+                        <span>Active Classes</span>
+                        <h2>42</h2>
+                        <small>Currently in progress</small>
+                    </div>
+                </div>
+
+                <div class="class-summary-card">
+                    <div class="summary-icon orange">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+                    <div>
+                        <span>Upcoming Classes</span>
+                        <h2>18</h2>
+                        <small>Waiting to start</small>
+                    </div>
+                </div>
+
+                <div class="class-summary-card">
+                    <div class="summary-icon purple">
+                        <i class="fa-solid fa-flag-checkered"></i>
+                    </div>
+                    <div>
+                        <span>Completed Classes</span>
+                        <h2>21</h2>
+                        <small>Successfully completed</small>
+                    </div>
+                </div>
+
+                <div class="class-summary-card risk-card">
+                    <div class="summary-icon red">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <div>
+                        <span>Classes At Risk</span>
+                        <h2>05</h2>
+                        <small>Require attention</small>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Class Directory -->
+            <section class="class-directory-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Class Directory</h2>
+                        <p>Monitor and manage all learning classes.</p>
+                    </div>
+
+                    <span class="class-total">86 Classes</span>
+                </div>
+
+                <!-- Search -->
+                <div class="class-search-toolbar">
+                    <div class="class-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            placeholder="Search class ID, name or teacher...">
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="class-filters">
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>Everyday Communication</option>
+                        <option>Public Speaking Skills</option>
+                        <option>Business English</option>
+                    </select>
+
+                    <select>
+                        <option>All Teachers</option>
+                        <option>Anna Wilson</option>
+                        <option>David Miller</option>
+                        <option>Sarah Johnson</option>
+                    </select>
+
+                    <select>
+                        <option>All Class Types</option>
+                        <option>1:1</option>
+                        <option>Group</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Upcoming</option>
+                        <option>Completed</option>
+                        <option>Paused</option>
+                        <option>At Risk</option>
+                    </select>
+
+                    <select>
+                        <option>All Progress</option>
+                        <option>0–25%</option>
+                        <option>26–50%</option>
+                        <option>51–75%</option>
+                        <option>76–100%</option>
+                    </select>
+
+                    <div class="class-date-filter">
+                        <input type="date" title="Start Date">
+                        <span>to</span>
+                        <input type="date" title="End Date">
+                    </div>
+
+                </div>
+
+                <!-- Table -->
+                <div class="class-table-wrapper">
+                    <table class="class-table">
+
+                        <thead>
+                            <tr>
+                                <th>Class ID</th>
+                                <th>Class Name</th>
+                                <th>Course</th>
+                                <th>Teacher</th>
+                                <th>Students</th>
+                                <th>Class Type</th>
+                                <th>Progress</th>
+                                <th>Next Session</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>CLS-001</td>
+                                <td>
+                                    <strong>Communication A1</strong>
+                                    <small class="table-subtitle">Morning Group</small>
+                                </td>
+                                <td>Everyday Communication</td>
+                                <td>
+                                    <div class="teacher-cell">
+                                        <div class="teacher-avatar">AW</div>
+                                        Anna Wilson
+                                    </div>
+                                </td>
+                                <td>08 / 10</td>
+                                <td><span class="type-badge group">Group</span></td>
+                                <td>
+                                    <div class="progress-cell">
+                                        <div class="progress-track">
+                                            <div style="width:65%"></div>
+                                        </div>
+                                        <span>65%</span>
+                                    </div>
+                                </td>
+                                <td>Dec 09, 09:00</td>
+                                <td><span class="class-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CLS-002</td>
+                                <td>
+                                    <strong>Public Speaking 01</strong>
+                                    <small class="table-subtitle">Evening Group</small>
+                                </td>
+                                <td>Public Speaking Skills</td>
+                                <td>
+                                    <div class="teacher-cell">
+                                        <div class="teacher-avatar">DM</div>
+                                        David Miller
+                                    </div>
+                                </td>
+                                <td>06 / 08</td>
+                                <td><span class="type-badge group">Group</span></td>
+                                <td>
+                                    <div class="progress-cell">
+                                        <div class="progress-track">
+                                            <div style="width:35%"></div>
+                                        </div>
+                                        <span>35%</span>
+                                    </div>
+                                </td>
+                                <td>Dec 09, 19:00</td>
+                                <td><span class="class-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CLS-003</td>
+                                <td>
+                                    <strong>Business English 1:1</strong>
+                                    <small class="table-subtitle">Individual Class</small>
+                                </td>
+                                <td>Business English</td>
+                                <td>
+                                    <div class="teacher-cell">
+                                        <div class="teacher-avatar">SJ</div>
+                                        Sarah Johnson
+                                    </div>
+                                </td>
+                                <td>01 / 01</td>
+                                <td><span class="type-badge individual">1:1</span></td>
+                                <td>
+                                    <div class="progress-cell">
+                                        <div class="progress-track">
+                                            <div style="width:85%"></div>
+                                        </div>
+                                        <span>85%</span>
+                                    </div>
+                                </td>
+                                <td>Dec 10, 14:00</td>
+                                <td><span class="class-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CLS-004</td>
+                                <td>
+                                    <strong>Communication B2</strong>
+                                    <small class="table-subtitle">Weekend Group</small>
+                                </td>
+                                <td>Everyday Communication</td>
+                                <td>
+                                    <div class="teacher-cell">
+                                        <div class="teacher-avatar">AW</div>
+                                        Anna Wilson
+                                    </div>
+                                </td>
+                                <td>05 / 10</td>
+                                <td><span class="type-badge group">Group</span></td>
+                                <td>
+                                    <div class="progress-cell">
+                                        <div class="progress-track">
+                                            <div class="risk-progress" style="width:20%"></div>
+                                        </div>
+                                        <span class="risk-text">20%</span>
+                                    </div>
+                                </td>
+                                <td>Dec 11, 10:00</td>
+                                <td><span class="class-status risk">At Risk</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>CLS-005</td>
+                                <td>
+                                    <strong>Kids Communication</strong>
+                                    <small class="table-subtitle">Beginner Group</small>
+                                </td>
+                                <td>Kids Communication</td>
+                                <td>
+                                    <div class="teacher-cell">
+                                        <div class="teacher-avatar">DM</div>
+                                        David Miller
+                                    </div>
+                                </td>
+                                <td>08 / 08</td>
+                                <td><span class="type-badge group">Group</span></td>
+                                <td>
+                                    <div class="progress-cell">
+                                        <div class="progress-track">
+                                            <div style="width:0%"></div>
+                                        </div>
+                                        <span>0%</span>
+                                    </div>
+                                </td>
+                                <td>Dec 15, 15:00</td>
+                                <td><span class="class-status upcoming">Upcoming</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="class-pagination">
+                    <span>Showing 1–5 of 86 classes</span>
+
+                    <div class="pagination-controls">
+                        <button disabled>
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>...</button>
+                        <button>18</button>
+                        <button>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+
+    </div>
+
+</div>
+
+</body>
+</html>

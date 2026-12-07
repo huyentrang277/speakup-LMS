@@ -1,0 +1,839 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/sales-crm.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item" active>
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="sales-crm-page">
+
+            <!-- Page Header -->
+            <section class="crm-page-header">
+                <div>
+                    <div class="crm-breadcrumb">Business Management / Sales & CRM</div>
+                    <h1>Sales & CRM</h1>
+                    <p>Manage leads, sales activities, course consultations and student enrollment.</p>
+                </div>
+
+                <div class="crm-header-actions">
+                    <button class="crm-btn crm-btn-outline">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export
+                    </button>
+                    <button class="crm-btn crm-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Lead
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="crm-summary-grid">
+
+                <article class="crm-summary-card">
+                    <div class="crm-summary-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <span>Total Leads</span>
+                        <strong>486</strong>
+                        <small>All registered prospects</small>
+                    </div>
+                </article>
+
+                <article class="crm-summary-card">
+                    <div class="crm-summary-icon orange">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+                    <div>
+                        <span>New Leads</span>
+                        <strong>64</strong>
+                        <small>New leads this month</small>
+                    </div>
+                </article>
+
+                <article class="crm-summary-card">
+                    <div class="crm-summary-icon green">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <span>Conversion Rate</span>
+                        <strong>28.5%</strong>
+                        <small>Lead to enrolled student</small>
+                    </div>
+                </article>
+
+                <article class="crm-summary-card">
+                    <div class="crm-summary-icon purple">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <span>Enrolled Students</span>
+                        <strong>139</strong>
+                        <small>Successfully converted</small>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Lead Management -->
+            <section class="crm-panel">
+
+                <div class="crm-section-heading">
+                    <div>
+                        <h2>Lead Management</h2>
+                        <p>Track potential customers and manage sales follow-up activities.</p>
+                    </div>
+                    <button class="crm-btn crm-btn-outline">
+                        <i class="fa-solid fa-filter"></i>
+                        More Filters
+                    </button>
+                </div>
+
+                <div class="crm-filter-bar">
+                    <div class="crm-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search lead name, phone or email...">
+                    </div>
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>English Communication</option>
+                        <option>Business English</option>
+                        <option>IELTS Speaking</option>
+                        <option>Kids English</option>
+                    </select>
+
+                    <select>
+                        <option>All Lead Sources</option>
+                        <option>Website</option>
+                        <option>Facebook</option>
+                        <option>Referral</option>
+                        <option>Hotline</option>
+                        <option>Other</option>
+                    </select>
+
+                    <select>
+                        <option>All Lead Status</option>
+                        <option>New Lead</option>
+                        <option>Contacted</option>
+                        <option>Consultation</option>
+                        <option>Trial Class</option>
+                        <option>Waiting for Payment</option>
+                        <option>Enrolled</option>
+                        <option>Lost</option>
+                    </select>
+                </div>
+
+                <div class="crm-table-wrapper">
+                    <table class="crm-table">
+                        <thead>
+                            <tr>
+                                <th>Lead Name</th>
+                                <th>Contact</th>
+                                <th>Interested Course</th>
+                                <th>Source</th>
+                                <th>Assigned Sales</th>
+                                <th>Lead Status</th>
+                                <th>Last Contact</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-blue">NA</div>
+                                        <div>
+                                            <strong>Nguyen Anh</strong>
+                                            <span>Lead #LD001</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="crm-contact">
+                                        <strong>0912 345 678</strong>
+                                        <span>anh.nguyen@email.com</span>
+                                    </div>
+                                </td>
+                                <td>English Communication</td>
+                                <td><span class="crm-source">Website</span></td>
+                                <td>Mai Tran</td>
+                                <td><span class="crm-status consultation">Consultation</span></td>
+                                <td>08 Dec 2026</td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-purple">TL</div>
+                                        <div>
+                                            <strong>Tran Minh Long</strong>
+                                            <span>Lead #LD002</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="crm-contact">
+                                        <strong>0987 654 321</strong>
+                                        <span>long.tran@email.com</span>
+                                    </div>
+                                </td>
+                                <td>Business English</td>
+                                <td><span class="crm-source">Facebook</span></td>
+                                <td>Hoang Le</td>
+                                <td><span class="crm-status contacted">Contacted</span></td>
+                                <td>07 Dec 2026</td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-orange">PH</div>
+                                        <div>
+                                            <strong>Pham Thu Ha</strong>
+                                            <span>Lead #LD003</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="crm-contact">
+                                        <strong>0903 222 111</strong>
+                                        <span>ha.pham@email.com</span>
+                                    </div>
+                                </td>
+                                <td>IELTS Speaking</td>
+                                <td><span class="crm-source">Referral</span></td>
+                                <td>Mai Tran</td>
+                                <td><span class="crm-status trial">Trial Class</span></td>
+                                <td>06 Dec 2026</td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-green">LV</div>
+                                        <div>
+                                            <strong>Le Quoc Viet</strong>
+                                            <span>Lead #LD004</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="crm-contact">
+                                        <strong>0968 111 222</strong>
+                                        <span>viet.le@email.com</span>
+                                    </div>
+                                </td>
+                                <td>Kids English</td>
+                                <td><span class="crm-source">Hotline</span></td>
+                                <td>Lan Pham</td>
+                                <td><span class="crm-status payment">Waiting for Payment</span></td>
+                                <td>05 Dec 2026</td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-pink">DT</div>
+                                        <div>
+                                            <strong>Doan Thanh Tam</strong>
+                                            <span>Lead #LD005</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="crm-contact">
+                                        <strong>0934 555 666</strong>
+                                        <span>tam.doan@email.com</span>
+                                    </div>
+                                </td>
+                                <td>English Communication</td>
+                                <td><span class="crm-source">Facebook</span></td>
+                                <td>Hoang Le</td>
+                                <td><span class="crm-status new">New Lead</span></td>
+                                <td>08 Dec 2026</td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="crm-table-footer">
+                    <span>Showing 1–5 of 486 leads</span>
+                    <div class="crm-pagination">
+                        <button disabled><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <span>...</span>
+                        <button>98</button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sales Pipeline -->
+            <section class="crm-panel">
+
+                <div class="crm-section-heading">
+                    <div>
+                        <h2>Sales Pipeline</h2>
+                        <p>Monitor lead progress across each stage of the sales process.</p>
+                    </div>
+                    <div class="crm-pipeline-actions">
+                        <span class="crm-pipeline-total">486 Total Leads</span>
+                        <button class="crm-btn crm-btn-outline">
+                            <i class="fa-solid fa-sliders"></i>
+                            Pipeline Settings
+                        </button>
+                    </div>
+                </div>
+
+                <div class="crm-pipeline">
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-new"></span>
+                                <strong>New Lead</strong>
+                            </div>
+                            <span class="pipeline-count">64</span>
+                        </div>
+                        <div class="crm-pipeline-value">64 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Doan Thanh Tam</strong>
+                                <span>LD005</span>
+                            </div>
+                            <p>English Communication</p>
+                            <div class="lead-card-footer">
+                                <span>Hoang Le</span>
+                                <span class="lead-avatar">HL</span>
+                            </div>
+                            <small>Last updated: Today</small>
+                        </article>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Nguyen Hoang Nam</strong>
+                                <span>LD012</span>
+                            </div>
+                            <p>Business English</p>
+                            <div class="lead-card-footer">
+                                <span>Mai Tran</span>
+                                <span class="lead-avatar">MT</span>
+                            </div>
+                            <small>Last updated: Today</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-contacted"></span>
+                                <strong>Contacted</strong>
+                            </div>
+                            <span class="pipeline-count">102</span>
+                        </div>
+                        <div class="crm-pipeline-value">102 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Tran Minh Long</strong>
+                                <span>LD002</span>
+                            </div>
+                            <p>Business English</p>
+                            <div class="lead-card-footer">
+                                <span>Hoang Le</span>
+                                <span class="lead-avatar">HL</span>
+                            </div>
+                            <small>Last updated: Yesterday</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-consultation"></span>
+                                <strong>Consultation</strong>
+                            </div>
+                            <span class="pipeline-count">78</span>
+                        </div>
+                        <div class="crm-pipeline-value">78 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Nguyen Anh</strong>
+                                <span>LD001</span>
+                            </div>
+                            <p>English Communication</p>
+                            <div class="lead-card-footer">
+                                <span>Mai Tran</span>
+                                <span class="lead-avatar">MT</span>
+                            </div>
+                            <small>Next follow-up: 09 Dec</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-trial"></span>
+                                <strong>Trial Class</strong>
+                            </div>
+                            <span class="pipeline-count">42</span>
+                        </div>
+                        <div class="crm-pipeline-value">42 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Pham Thu Ha</strong>
+                                <span>LD003</span>
+                            </div>
+                            <p>IELTS Speaking</p>
+                            <div class="lead-card-footer">
+                                <span>Mai Tran</span>
+                                <span class="lead-avatar">MT</span>
+                            </div>
+                            <small>Trial: 10 Dec</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-payment"></span>
+                                <strong>Waiting for Payment</strong>
+                            </div>
+                            <span class="pipeline-count">31</span>
+                        </div>
+                        <div class="crm-pipeline-value">31 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Le Quoc Viet</strong>
+                                <span>LD004</span>
+                            </div>
+                            <p>Kids English</p>
+                            <div class="lead-card-footer">
+                                <span>Lan Pham</span>
+                                <span class="lead-avatar">LP</span>
+                            </div>
+                            <small>Follow-up: 09 Dec</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-enrolled"></span>
+                                <strong>Enrolled</strong>
+                            </div>
+                            <span class="pipeline-count">139</span>
+                        </div>
+                        <div class="crm-pipeline-value">139 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Vo Minh Chau</strong>
+                                <span>LD008</span>
+                            </div>
+                            <p>English Communication</p>
+                            <div class="lead-card-footer">
+                                <span>Lan Pham</span>
+                                <span class="lead-avatar">LP</span>
+                            </div>
+                            <small>Enrolled: 07 Dec</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                    <div class="crm-pipeline-column">
+                        <div class="crm-pipeline-heading">
+                            <div>
+                                <span class="pipeline-dot dot-lost"></span>
+                                <strong>Lost</strong>
+                            </div>
+                            <span class="pipeline-count">30</span>
+                        </div>
+                        <div class="crm-pipeline-value">30 leads</div>
+
+                        <article class="crm-lead-card">
+                            <div class="lead-card-top">
+                                <strong>Hoang Gia Bao</strong>
+                                <span>LD019</span>
+                            </div>
+                            <p>Business English</p>
+                            <div class="lead-card-footer">
+                                <span>Hoang Le</span>
+                                <span class="lead-avatar">HL</span>
+                            </div>
+                            <small>Reason: Not interested</small>
+                        </article>
+
+                        <button class="crm-add-lead">+ Add lead</button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Enrollment Management -->
+            <section class="crm-panel">
+
+                <div class="crm-section-heading">
+                    <div>
+                        <h2>Enrollment Management</h2>
+                        <p>Track course registrations, order values and payment status.</p>
+                    </div>
+                    <button class="crm-btn crm-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Enrollment
+                    </button>
+                </div>
+
+                <div class="crm-filter-bar enrollment-filters">
+                    <div class="crm-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search student or enrollment ID...">
+                    </div>
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>English Communication</option>
+                        <option>Business English</option>
+                        <option>IELTS Speaking</option>
+                    </select>
+
+                    <select>
+                        <option>All Payment Status</option>
+                        <option>Paid</option>
+                        <option>Pending</option>
+                        <option>Partial Payment</option>
+                        <option>Overdue</option>
+                    </select>
+                </div>
+
+                <div class="crm-table-wrapper">
+                    <table class="crm-table enrollment-table">
+                        <thead>
+                            <tr>
+                                <th>Enrollment ID</th>
+                                <th>Student</th>
+                                <th>Registered Course</th>
+                                <th>Enrollment Date</th>
+                                <th>Sales Representative</th>
+                                <th>Order Value</th>
+                                <th>Payment Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><strong>ENR001</strong></td>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-blue">VC</div>
+                                        <div>
+                                            <strong>Vo Minh Chau</strong>
+                                            <span>STU001</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>English Communication</td>
+                                <td>07 Dec 2026</td>
+                                <td>Lan Pham</td>
+                                <td class="order-value">12,000,000 VND</td>
+                                <td><span class="payment-status paid">Paid</span></td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>ENR002</strong></td>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-purple">NT</div>
+                                        <div>
+                                            <strong>Nguyen Duc Thang</strong>
+                                            <span>STU002</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Business English</td>
+                                <td>06 Dec 2026</td>
+                                <td>Mai Tran</td>
+                                <td class="order-value">15,000,000 VND</td>
+                                <td><span class="payment-status pending">Pending</span></td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>ENR003</strong></td>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-orange">PH</div>
+                                        <div>
+                                            <strong>Pham Thu Ha</strong>
+                                            <span>STU003</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>IELTS Speaking</td>
+                                <td>05 Dec 2026</td>
+                                <td>Mai Tran</td>
+                                <td class="order-value">18,000,000 VND</td>
+                                <td><span class="payment-status partial">Partial Payment</span></td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>ENR004</strong></td>
+                                <td>
+                                    <div class="crm-person">
+                                        <div class="crm-avatar avatar-green">LV</div>
+                                        <div>
+                                            <strong>Le Quoc Viet</strong>
+                                            <span>STU004</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Kids English</td>
+                                <td>04 Dec 2026</td>
+                                <td>Lan Pham</td>
+                                <td class="order-value">9,000,000 VND</td>
+                                <td><span class="payment-status overdue">Overdue</span></td>
+                                <td><button class="crm-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="crm-table-footer">
+                    <span>Showing 1–4 of 139 enrollments</span>
+                    <div class="crm-pagination">
+                        <button disabled><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <span>...</span>
+                        <button>28</button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

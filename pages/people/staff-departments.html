@@ -1,0 +1,908 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/staff.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item" active>
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content staff-page">
+
+            <!-- Page Header -->
+            <section class="staff-page-header">
+                <div>
+                    <div class="staff-breadcrumb">People Management / Staff & Departments</div>
+                    <h1>Staff & Departments</h1>
+                    <p>Manage internal employees, departments, reporting lines and responsibilities.</p>
+                </div>
+
+                <div class="staff-header-actions">
+                    <button class="staff-btn staff-btn-outline">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export
+                    </button>
+                    <button class="staff-btn staff-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Staff
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="staff-summary-grid">
+
+                <article class="staff-summary-card">
+                    <div class="staff-summary-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div class="staff-summary-info">
+                        <span>Total Staff</span>
+                        <strong>64</strong>
+                        <small>Registered employees</small>
+                    </div>
+                </article>
+
+                <article class="staff-summary-card">
+                    <div class="staff-summary-icon green">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <div class="staff-summary-info">
+                        <span>Active Staff</span>
+                        <strong>58</strong>
+                        <small>Currently working</small>
+                    </div>
+                </article>
+
+                <article class="staff-summary-card">
+                    <div class="staff-summary-icon purple">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <div class="staff-summary-info">
+                        <span>Departments</span>
+                        <strong>05</strong>
+                        <small>Active departments</small>
+                    </div>
+                </article>
+
+                <article class="staff-summary-card">
+                    <div class="staff-summary-icon orange">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div class="staff-summary-info">
+                        <span>Pending Approvals</span>
+                        <strong>06</strong>
+                        <small>Waiting for approval</small>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Main Tabs -->
+            <section class="staff-panel staff-main-panel">
+
+                <nav class="staff-main-tabs">
+                    <button class="active">
+                        <i class="fa-solid fa-users"></i>
+                        Staff Directory
+                    </button>
+                    <button>
+                        <i class="fa-solid fa-building"></i>
+                        Departments
+                    </button>
+                    <button>
+                        <i class="fa-solid fa-sitemap"></i>
+                        Organization Chart
+                    </button>
+                    <button>
+                        <i class="fa-solid fa-user-shield"></i>
+                        Roles & Responsibilities
+                    </button>
+                </nav>
+
+                <!-- STAFF DIRECTORY -->
+                <div class="staff-tab-content">
+
+                    <div class="staff-section-heading">
+                        <div>
+                            <h2>Staff Directory</h2>
+                            <p>View and manage internal employees across all departments.</p>
+                        </div>
+
+                        <button class="staff-btn staff-btn-outline">
+                            <i class="fa-solid fa-filter"></i>
+                            More Filters
+                        </button>
+                    </div>
+
+                    <!-- Filters -->
+                    <div class="staff-filter-bar">
+                        <div class="staff-search">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Search name, employee ID or email...">
+                        </div>
+
+                        <select>
+                            <option>All Departments</option>
+                            <option>Academic Operations</option>
+                            <option>Sales</option>
+                            <option>Finance & Accounting</option>
+                            <option>Customer Support</option>
+                            <option>Management</option>
+                        </select>
+
+                        <select>
+                            <option>All Employment Status</option>
+                            <option>Active</option>
+                            <option>On Leave</option>
+                            <option>Probation</option>
+                            <option>Inactive</option>
+                        </select>
+                    </div>
+
+                    <!-- Staff Table -->
+                    <div class="staff-table-wrapper">
+                        <table class="staff-table">
+                            <thead>
+                                <tr>
+                                    <th>Employee</th>
+                                    <th>Employee ID</th>
+                                    <th>Department</th>
+                                    <th>Job Title</th>
+                                    <th>Manager</th>
+                                    <th>Email</th>
+                                    <th>Employment Status</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-blue">NT</div>
+                                            <div>
+                                                <strong>Nguyen Thanh</strong>
+                                                <span>Full-time</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST001</td>
+                                    <td>Management</td>
+                                    <td>Operations Director</td>
+                                    <td>—</td>
+                                    <td>thanh.nguyen@speakup.com</td>
+                                    <td><span class="staff-status active">Active</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-green">LM</div>
+                                            <div>
+                                                <strong>Le Minh Anh</strong>
+                                                <span>Full-time</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST002</td>
+                                    <td>Academic Operations</td>
+                                    <td>Academic Coordinator</td>
+                                    <td>Nguyen Thanh</td>
+                                    <td>minhanh.le@speakup.com</td>
+                                    <td><span class="staff-status active">Active</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-purple">TH</div>
+                                            <div>
+                                                <strong>Tran Hoang</strong>
+                                                <span>Full-time</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST003</td>
+                                    <td>Sales</td>
+                                    <td>Sales Team Lead</td>
+                                    <td>Nguyen Thanh</td>
+                                    <td>hoang.tran@speakup.com</td>
+                                    <td><span class="staff-status active">Active</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-orange">PH</div>
+                                            <div>
+                                                <strong>Pham Thu Ha</strong>
+                                                <span>Full-time</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST004</td>
+                                    <td>Finance & Accounting</td>
+                                    <td>Accountant</td>
+                                    <td>Nguyen Thanh</td>
+                                    <td>ha.pham@speakup.com</td>
+                                    <td><span class="staff-status leave">On Leave</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-pink">DV</div>
+                                            <div>
+                                                <strong>Doan Vy</strong>
+                                                <span>Probation</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST005</td>
+                                    <td>Customer Support</td>
+                                    <td>Support Specialist</td>
+                                    <td>Le Minh Anh</td>
+                                    <td>vy.doan@speakup.com</td>
+                                    <td><span class="staff-status probation">Probation</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <div class="staff-identity">
+                                            <div class="staff-avatar avatar-teal">HT</div>
+                                            <div>
+                                                <strong>Hoang Tuan</strong>
+                                                <span>Full-time</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>ST006</td>
+                                    <td>Academic Operations</td>
+                                    <td>Academic Specialist</td>
+                                    <td>Le Minh Anh</td>
+                                    <td>tuan.hoang@speakup.com</td>
+                                    <td><span class="staff-status active">Active</span></td>
+                                    <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="staff-table-footer">
+                        <span>Showing 1–6 of 64 employees</span>
+                        <div class="staff-pagination">
+                            <button disabled><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="current">1</button>
+                            <button>2</button>
+                            <button>3</button>
+                            <span>...</span>
+                            <button>11</button>
+                            <button><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Staff Quick Profile -->
+                    <div class="staff-quick-profile">
+                        <div class="staff-section-heading">
+                            <div>
+                                <h2>Staff Overview</h2>
+                                <p>Quick overview of the selected employee.</p>
+                            </div>
+                            <button class="staff-btn staff-btn-outline">
+                                <i class="fa-solid fa-pen"></i>
+                                Edit Staff
+                            </button>
+                        </div>
+
+                        <div class="staff-profile-overview">
+                            <div class="staff-profile-person">
+                                <div class="staff-profile-avatar">LM</div>
+                                <div>
+                                    <h3>Le Minh Anh</h3>
+                                    <p>ST002 · Academic Coordinator</p>
+                                    <span class="staff-status active">Active</span>
+                                </div>
+                            </div>
+
+                            <div class="staff-profile-details">
+                                <div>
+                                    <span>Department</span>
+                                    <strong>Academic Operations</strong>
+                                </div>
+                                <div>
+                                    <span>Manager</span>
+                                    <strong>Nguyen Thanh</strong>
+                                </div>
+                                <div>
+                                    <span>Email</span>
+                                    <strong>minhanh.le@speakup.com</strong>
+                                </div>
+                                <div>
+                                    <span>Phone</span>
+                                    <strong>+84 987 654 321</strong>
+                                </div>
+                                <div>
+                                    <span>Employment Type</span>
+                                    <strong>Full-time</strong>
+                                </div>
+                                <div>
+                                    <span>Start Date</span>
+                                    <strong>15 Jan 2024</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- DEPARTMENT MANAGEMENT -->
+            <section class="staff-panel">
+                <div class="staff-section-heading">
+                    <div>
+                        <h2>Department Management</h2>
+                        <p>Organize internal teams and manage department responsibilities.</p>
+                    </div>
+
+                    <button class="staff-btn staff-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Department
+                    </button>
+                </div>
+
+                <div class="department-grid">
+
+                    <article class="department-card">
+                        <div class="department-card-top">
+                            <div class="department-icon blue">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <h3>Academic Operations</h3>
+                        <p>Manage courses, classes, schedules and academic quality.</p>
+                        <div class="department-meta">
+                            <span><i class="fa-solid fa-users"></i> 18 Staff</span>
+                            <span class="department-state">Active</span>
+                        </div>
+                        <div class="department-manager">
+                            <div class="manager-avatar">LM</div>
+                            <div>
+                                <span>Department Manager</span>
+                                <strong>Le Minh Anh</strong>
+                            </div>
+                        </div>
+                        <button class="department-view-btn">View Department <i class="fa-solid fa-arrow-right"></i></button>
+                    </article>
+
+                    <article class="department-card">
+                        <div class="department-card-top">
+                            <div class="department-icon green">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <h3>Sales</h3>
+                        <p>Manage customer acquisition, consultation and course sales.</p>
+                        <div class="department-meta">
+                            <span><i class="fa-solid fa-users"></i> 14 Staff</span>
+                            <span class="department-state">Active</span>
+                        </div>
+                        <div class="department-manager">
+                            <div class="manager-avatar green">TH</div>
+                            <div>
+                                <span>Department Manager</span>
+                                <strong>Tran Hoang</strong>
+                            </div>
+                        </div>
+                        <button class="department-view-btn">View Department <i class="fa-solid fa-arrow-right"></i></button>
+                    </article>
+
+                    <article class="department-card">
+                        <div class="department-card-top">
+                            <div class="department-icon orange">
+                                <i class="fa-solid fa-calculator"></i>
+                            </div>
+                            <button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <h3>Finance & Accounting</h3>
+                        <p>Manage revenue, expenses, payments and financial records.</p>
+                        <div class="department-meta">
+                            <span><i class="fa-solid fa-users"></i> 8 Staff</span>
+                            <span class="department-state">Active</span>
+                        </div>
+                        <div class="department-manager">
+                            <div class="manager-avatar orange">PH</div>
+                            <div>
+                                <span>Department Manager</span>
+                                <strong>Pham Thu Ha</strong>
+                            </div>
+                        </div>
+                        <button class="department-view-btn">View Department <i class="fa-solid fa-arrow-right"></i></button>
+                    </article>
+
+                    <article class="department-card">
+                        <div class="department-card-top">
+                            <div class="department-icon purple">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <h3>Customer Support</h3>
+                        <p>Handle customer inquiries, support requests and service quality.</p>
+                        <div class="department-meta">
+                            <span><i class="fa-solid fa-users"></i> 16 Staff</span>
+                            <span class="department-state">Active</span>
+                        </div>
+                        <div class="department-manager">
+                            <div class="manager-avatar purple">DV</div>
+                            <div>
+                                <span>Department Manager</span>
+                                <strong>Doan Vy</strong>
+                            </div>
+                        </div>
+                        <button class="department-view-btn">View Department <i class="fa-solid fa-arrow-right"></i></button>
+                    </article>
+
+                    <article class="department-card">
+                        <div class="department-card-top">
+                            <div class="department-icon navy">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                        </div>
+                        <h3>Management</h3>
+                        <p>Oversee business operations, strategy and organizational performance.</p>
+                        <div class="department-meta">
+                            <span><i class="fa-solid fa-users"></i> 8 Staff</span>
+                            <span class="department-state">Active</span>
+                        </div>
+                        <div class="department-manager">
+                            <div class="manager-avatar navy">NT</div>
+                            <div>
+                                <span>Department Manager</span>
+                                <strong>Nguyen Thanh</strong>
+                            </div>
+                        </div>
+                        <button class="department-view-btn">View Department <i class="fa-solid fa-arrow-right"></i></button>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- ORGANIZATION CHART -->
+            <section class="staff-panel">
+                <div class="staff-section-heading">
+                    <div>
+                        <h2>Organization Chart</h2>
+                        <p>View reporting lines and management structure across SpeakUp.</p>
+                    </div>
+                    <button class="staff-btn staff-btn-outline">
+                        <i class="fa-solid fa-expand"></i>
+                        View Full Chart
+                    </button>
+                </div>
+
+                <div class="org-chart">
+
+                    <div class="org-level">
+                        <div class="org-card org-top-card">
+                            <div class="org-person-avatar">NT</div>
+                            <div>
+                                <strong>Nguyen Thanh</strong>
+                                <span>Operations Director</span>
+                                <small>Management</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="org-connector-vertical"></div>
+                    <div class="org-connector-horizontal"></div>
+
+                    <div class="org-departments">
+
+                        <div class="org-branch">
+                            <div class="org-connector-vertical short"></div>
+                            <div class="org-department-card">
+                                <div class="org-department-heading blue">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    Academic Operations
+                                </div>
+                                <div class="org-person-row">
+                                    <div class="org-person-avatar small">LM</div>
+                                    <div>
+                                        <strong>Le Minh Anh</strong>
+                                        <span>Department Manager</span>
+                                    </div>
+                                </div>
+                                <div class="org-team-count">18 Staff</div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">HT</div>
+                                    <div>
+                                        <strong>Hoang Tuan</strong>
+                                        <span>Academic Specialist</span>
+                                    </div>
+                                </div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">MK</div>
+                                    <div>
+                                        <strong>Mai Khanh</strong>
+                                        <span>Academic Coordinator</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="org-branch">
+                            <div class="org-connector-vertical short"></div>
+                            <div class="org-department-card">
+                                <div class="org-department-heading green">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                    Sales
+                                </div>
+                                <div class="org-person-row">
+                                    <div class="org-person-avatar small">TH</div>
+                                    <div>
+                                        <strong>Tran Hoang</strong>
+                                        <span>Department Manager</span>
+                                    </div>
+                                </div>
+                                <div class="org-team-count">14 Staff</div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">AN</div>
+                                    <div>
+                                        <strong>An Nguyen</strong>
+                                        <span>Sales Executive</span>
+                                    </div>
+                                </div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">TL</div>
+                                    <div>
+                                        <strong>Thu Linh</strong>
+                                        <span>Sales Consultant</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="org-branch">
+                            <div class="org-connector-vertical short"></div>
+                            <div class="org-department-card">
+                                <div class="org-department-heading orange">
+                                    <i class="fa-solid fa-calculator"></i>
+                                    Finance & Accounting
+                                </div>
+                                <div class="org-person-row">
+                                    <div class="org-person-avatar small">PH</div>
+                                    <div>
+                                        <strong>Pham Thu Ha</strong>
+                                        <span>Department Manager</span>
+                                    </div>
+                                </div>
+                                <div class="org-team-count">8 Staff</div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">QD</div>
+                                    <div>
+                                        <strong>Quang Do</strong>
+                                        <span>Accountant</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="org-branch">
+                            <div class="org-connector-vertical short"></div>
+                            <div class="org-department-card">
+                                <div class="org-department-heading purple">
+                                    <i class="fa-solid fa-headset"></i>
+                                    Customer Support
+                                </div>
+                                <div class="org-person-row">
+                                    <div class="org-person-avatar small">DV</div>
+                                    <div>
+                                        <strong>Doan Vy</strong>
+                                        <span>Department Manager</span>
+                                    </div>
+                                </div>
+                                <div class="org-team-count">16 Staff</div>
+                                <div class="org-subordinate">
+                                    <div class="org-person-avatar tiny">BT</div>
+                                    <div>
+                                        <strong>Bao Tran</strong>
+                                        <span>Support Specialist</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="org-chart-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>Organization chart displays the reporting structure. Management is shown as the top-level department.</span>
+                </div>
+            </section>
+
+            <!-- ROLES & RESPONSIBILITIES -->
+            <section class="staff-panel">
+                <div class="staff-section-heading">
+                    <div>
+                        <h2>Roles & Responsibilities</h2>
+                        <p>Define employee roles, responsibilities and access scope.</p>
+                    </div>
+                    <button class="staff-btn staff-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Assign Role
+                    </button>
+                </div>
+
+                <div class="role-table-wrapper">
+                    <table class="staff-table role-table">
+                        <thead>
+                            <tr>
+                                <th>Role</th>
+                                <th>Department</th>
+                                <th>Responsibilities</th>
+                                <th>Access Scope</th>
+                                <th>Assigned Staff</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td><strong>Operations Director</strong></td>
+                                <td>Management</td>
+                                <td>Oversee business operations and department performance.</td>
+                                <td><span class="access-tag full">Full Access</span></td>
+                                <td>1 Staff</td>
+                                <td><span class="staff-status active">Active</span></td>
+                                <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Academic Coordinator</strong></td>
+                                <td>Academic Operations</td>
+                                <td>Coordinate classes, schedules and academic operations.</td>
+                                <td><span class="access-tag department">Department</span></td>
+                                <td>6 Staff</td>
+                                <td><span class="staff-status active">Active</span></td>
+                                <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Sales Executive</strong></td>
+                                <td>Sales</td>
+                                <td>Consult customers and manage course sales activities.</td>
+                                <td><span class="access-tag limited">Limited</span></td>
+                                <td>10 Staff</td>
+                                <td><span class="staff-status active">Active</span></td>
+                                <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Accountant</strong></td>
+                                <td>Finance & Accounting</td>
+                                <td>Manage financial records, payments and reports.</td>
+                                <td><span class="access-tag department">Department</span></td>
+                                <td>5 Staff</td>
+                                <td><span class="staff-status active">Active</span></td>
+                                <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+
+                            <tr>
+                                <td><strong>Support Specialist</strong></td>
+                                <td>Customer Support</td>
+                                <td>Handle customer requests and support operations.</td>
+                                <td><span class="access-tag limited">Limited</span></td>
+                                <td>12 Staff</td>
+                                <td><span class="staff-status active">Active</span></td>
+                                <td><button class="staff-icon-btn"><i class="fa-solid fa-ellipsis"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

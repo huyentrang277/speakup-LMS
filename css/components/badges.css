@@ -1,0 +1,102 @@
+
+/* =====================================================
+   BADGES
+   ===================================================== */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge-success {
+    color: var(--success);
+    background: var(--success-bg, #E8F4EE);
+}
+
+.badge-warning {
+    color: var(--warning);
+    background: var(--warning-bg, #FBF2E3);
+}
+
+.badge-danger {
+    color: var(--danger);
+    background: var(--danger-bg, #FBEDEC);
+}
+
+.badge-info {
+    color: var(--info);
+    background: var(--info-bg, #EAF2F9);
+}
+
+.badge-neutral {
+    color: var(--text-secondary);
+    background: var(--surface-secondary);
+}
+
+.badge-primary {
+    color: var(--primary);
+    background: var(--primary-soft, #E8F1F8);
+}
+
+/* STATUS DOT */
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+    background: currentColor;
+    flex-shrink: 0;
+}
+
+.status-live {
+    color: var(--danger);
+}
+
+.status-active {
+    color: var(--success);
+}
+
+.status-pending {
+    color: var(--warning);
+}
+
+.status-inactive {
+    color: var(--text-muted);
+}
+
+.status-completed {
+    color: var(--info);
+}
+
+/* LIVE INDICATOR */
+
+.live-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--danger);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.live-indicator .status-dot {
+    animation: live-pulse 1.5s infinite;
+}
+
+@keyframes live-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.35;
+    }
+}

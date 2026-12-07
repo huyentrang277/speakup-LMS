@@ -1,0 +1,855 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/attendance-evaluation.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item" active>
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content attendance-page">
+
+            <!-- PAGE HEADER -->
+            <section class="page-header attendance-header">
+                <div>
+                    <div class="breadcrumb">
+                        <span>Workspace</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span>Academic Operations</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <strong>Attendance & Evaluation</strong>
+                    </div>
+
+                    <h1>Attendance & Evaluation</h1>
+                    <p>Monitor student attendance, participation and learning performance.</p>
+                </div>
+
+                <div class="attendance-header-actions">
+                    <button class="btn btn-outline" id="exportAttendanceBtn">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export Report
+                    </button>
+
+                    <button class="btn btn-primary" id="reviewAttendanceBtn">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                        Review Attendance
+                    </button>
+                </div>
+            </section>
+
+
+            <!-- SUMMARY CARDS -->
+            <section class="attendance-summary">
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <span>Total Sessions</span>
+                        <div class="attendance-stat-icon blue">
+                            <i class="fa-regular fa-calendar-days"></i>
+                        </div>
+                    </div>
+                    <h2>248</h2>
+                    <span class="attendance-stat-description">
+                        Sessions recorded this month
+                    </span>
+                </div>
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <span>Attendance Rate</span>
+                        <div class="attendance-stat-icon green">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <h2>92.5%</h2>
+                    <span class="attendance-stat-description positive">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        3.2% compared to last month
+                    </span>
+                </div>
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <span>Absent Students</span>
+                        <div class="attendance-stat-icon red">
+                            <i class="fa-solid fa-user-xmark"></i>
+                        </div>
+                    </div>
+                    <h2>18</h2>
+                    <span class="attendance-stat-description">
+                        Students absent this month
+                    </span>
+                </div>
+
+                <div class="attendance-stat-card">
+                    <div class="attendance-stat-top">
+                        <span>Pending Evaluations</span>
+                        <div class="attendance-stat-icon orange">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                    </div>
+                    <h2>12</h2>
+                    <span class="attendance-stat-description warning">
+                        Require teacher review
+                    </span>
+                </div>
+
+            </section>
+
+
+            <!-- ATTENDANCE MANAGEMENT -->
+            <section class="attendance-panel">
+
+                <div class="attendance-panel-header">
+                    <div>
+                        <h2>Attendance Management</h2>
+                        <p>Track student participation in each class session.</p>
+                    </div>
+
+                    <div class="attendance-panel-actions">
+                        <button class="btn btn-outline" id="editAttendanceBtn">
+                            <i class="fa-regular fa-pen-to-square"></i>
+                            Edit Attendance
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- ATTENDANCE FILTERS -->
+                <div class="attendance-filters">
+
+                    <div class="attendance-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            id="attendanceSearch"
+                            placeholder="Search student or class...">
+                    </div>
+
+                    <select id="attendanceClassFilter">
+                        <option value="">All Classes</option>
+                        <option value="Class 01">Class 01</option>
+                        <option value="Class 02">Class 02</option>
+                        <option value="Class 03">Class 03</option>
+                    </select>
+
+                    <select id="attendanceSessionFilter">
+                        <option value="">All Sessions</option>
+                        <option value="Session 05">Session 05</option>
+                        <option value="Session 06">Session 06</option>
+                        <option value="Session 07">Session 07</option>
+                    </select>
+
+                    <select id="attendanceStatusFilter">
+                        <option value="">All Attendance</option>
+                        <option value="Present">Present</option>
+                        <option value="Partial Attendance">Partial Attendance</option>
+                        <option value="Late">Late</option>
+                        <option value="Absent">Absent</option>
+                    </select>
+
+                </div>
+
+
+                <!-- ATTENDANCE TABLE -->
+                <div class="attendance-table-wrapper">
+
+                    <table class="attendance-table">
+
+                        <thead>
+                            <tr>
+                                <th>STUDENT</th>
+                                <th>CLASS</th>
+                                <th>SESSION</th>
+                                <th>JOIN TIME</th>
+                                <th>DURATION</th>
+                                <th>PARTICIPATION</th>
+                                <th>ATTENDANCE</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr data-student="Student A"
+                                data-class="Class 01"
+                                data-session="Session 05"
+                                data-status="Present">
+
+                                <td>
+                                    <div class="attendance-student">
+                                        <div class="student-avatar avatar-blue">A</div>
+                                        <div>
+                                            <strong>Student A</strong>
+                                            <small>STU-001</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Class 01</td>
+                                <td>Session 05</td>
+                                <td>09:00 AM</td>
+                                <td>55 min</td>
+
+                                <td>
+                                    <div class="participation-cell">
+                                        <div class="participation-bar">
+                                            <span style="width:92%"></span>
+                                        </div>
+                                        <strong>92%</strong>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="attendance-badge present">
+                                        Present
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="table-action-btn" title="View details">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="table-action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-student="Student B"
+                                data-class="Class 01"
+                                data-session="Session 05"
+                                data-status="Late">
+
+                                <td>
+                                    <div class="attendance-student">
+                                        <div class="student-avatar avatar-purple">B</div>
+                                        <div>
+                                            <strong>Student B</strong>
+                                            <small>STU-002</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Class 01</td>
+                                <td>Session 05</td>
+                                <td>09:12 AM</td>
+                                <td>43 min</td>
+
+                                <td>
+                                    <div class="participation-cell">
+                                        <div class="participation-bar warning-bar">
+                                            <span style="width:72%"></span>
+                                        </div>
+                                        <strong>72%</strong>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="attendance-badge late">
+                                        Late
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="table-action-btn" title="View details">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="table-action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-student="Student C"
+                                data-class="Class 01"
+                                data-session="Session 05"
+                                data-status="Partial Attendance">
+
+                                <td>
+                                    <div class="attendance-student">
+                                        <div class="student-avatar avatar-green">C</div>
+                                        <div>
+                                            <strong>Student C</strong>
+                                            <small>STU-003</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Class 01</td>
+                                <td>Session 05</td>
+                                <td>09:25 AM</td>
+                                <td>30 min</td>
+
+                                <td>
+                                    <div class="participation-cell">
+                                        <div class="participation-bar warning-bar">
+                                            <span style="width:50%"></span>
+                                        </div>
+                                        <strong>50%</strong>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="attendance-badge partial">
+                                        Partial Attendance
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="table-action-btn" title="View details">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="table-action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-student="Student D"
+                                data-class="Class 01"
+                                data-session="Session 05"
+                                data-status="Absent">
+
+                                <td>
+                                    <div class="attendance-student">
+                                        <div class="student-avatar avatar-orange">D</div>
+                                        <div>
+                                            <strong>Student D</strong>
+                                            <small>STU-004</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Class 01</td>
+                                <td>Session 05</td>
+                                <td>—</td>
+                                <td>0 min</td>
+
+                                <td>
+                                    <div class="participation-cell">
+                                        <div class="participation-bar absent-bar">
+                                            <span style="width:0%"></span>
+                                        </div>
+                                        <strong>0%</strong>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="attendance-badge absent">
+                                        Absent
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="table-action-btn" title="View details">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="table-action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr data-student="Student E"
+                                data-class="Class 02"
+                                data-session="Session 06"
+                                data-status="Present">
+
+                                <td>
+                                    <div class="attendance-student">
+                                        <div class="student-avatar avatar-blue">E</div>
+                                        <div>
+                                            <strong>Student E</strong>
+                                            <small>STU-005</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Class 02</td>
+                                <td>Session 06</td>
+                                <td>10:00 AM</td>
+                                <td>60 min</td>
+
+                                <td>
+                                    <div class="participation-cell">
+                                        <div class="participation-bar">
+                                            <span style="width:100%"></span>
+                                        </div>
+                                        <strong>100%</strong>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="attendance-badge present">
+                                        Present
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <button class="table-action-btn" title="View details">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="table-action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="attendance-table-footer">
+                    <span>Showing 5 of 248 attendance records</span>
+
+                    <div class="attendance-pagination">
+                        <button disabled>
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="active">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <span>...</span>
+                        <button>10</button>
+                        <button>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- EVALUATION SECTION -->
+            <section class="evaluation-section">
+
+                <div class="evaluation-section-header">
+                    <div>
+                        <h2>Session Evaluation</h2>
+                        <p>Review teaching quality and student learning performance.</p>
+                    </div>
+
+                    <button class="btn btn-primary" id="submitEvaluationBtn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Submit Evaluation
+                    </button>
+                </div>
+
+
+                <div class="evaluation-grid">
+
+                    <!-- TEACHER EVALUATION -->
+                    <div class="evaluation-card">
+
+                        <div class="evaluation-card-header">
+                            <div class="evaluation-icon teacher-evaluation-icon">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+                            <div>
+                                <h3>Teacher Evaluation</h3>
+                                <span>Teaching quality assessment</span>
+                            </div>
+                            <span class="evaluation-status completed-evaluation">
+                                Completed
+                            </span>
+                        </div>
+
+                        <div class="evaluation-content">
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Lesson Completion</span>
+                                    <strong>95%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:95%"></span>
+                                </div>
+                            </div>
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Teacher Performance</span>
+                                    <strong>90%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:90%"></span>
+                                </div>
+                            </div>
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Class Interaction</span>
+                                    <strong>88%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:88%"></span>
+                                </div>
+                            </div>
+
+                            <div class="teacher-feedback">
+                                <span>Teacher Feedback</span>
+                                <p>
+                                    Students actively participated in the lesson.
+                                    Good classroom interaction and lesson delivery.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="evaluation-card-footer">
+                            <span>Teacher: Sarah Johnson</span>
+                            <button class="text-action">View Details</button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- STUDENT EVALUATION -->
+                    <div class="evaluation-card">
+
+                        <div class="evaluation-card-header">
+                            <div class="evaluation-icon student-evaluation-icon">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+                            <div>
+                                <h3>Student Evaluation</h3>
+                                <span>Learning performance assessment</span>
+                            </div>
+                            <span class="evaluation-status pending-evaluation">
+                                Pending
+                            </span>
+                        </div>
+
+                        <div class="evaluation-content">
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Student Participation</span>
+                                    <strong>85%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:85%"></span>
+                                </div>
+                            </div>
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Speaking Performance</span>
+                                    <strong>78%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:78%"></span>
+                                </div>
+                            </div>
+
+                            <div class="evaluation-metric">
+                                <div>
+                                    <span>Homework Completion</span>
+                                    <strong>70%</strong>
+                                </div>
+                                <div class="evaluation-progress">
+                                    <span style="width:70%"></span>
+                                </div>
+                            </div>
+
+                            <div class="teacher-feedback">
+                                <span>Teacher Feedback</span>
+                                <p>
+                                    Students need more speaking practice and
+                                    improvement in pronunciation.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="evaluation-card-footer">
+                            <span>Class: Class 01 · Session 05</span>
+                            <button class="text-action">Review Evaluation</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ATTENDANCE POLICY -->
+            <section class="attendance-policy-section">
+
+                <div class="attendance-panel-header">
+                    <div>
+                        <h2>Attendance Policy</h2>
+                        <p>Configure attendance rules based on class participation duration.</p>
+                    </div>
+
+                    <button class="btn btn-outline" id="editPolicyBtn">
+                        <i class="fa-solid fa-gear"></i>
+                        Configure Policy
+                    </button>
+                </div>
+
+                <div class="attendance-policy-content">
+
+                    <div class="policy-description">
+                        <div class="policy-info-icon">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+                        <div>
+                            <h3>Participation-based Attendance</h3>
+                            <p>
+                                Attendance is automatically calculated based on
+                                the percentage of time a student participates
+                                in a live classroom session.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="policy-rules">
+
+                        <div class="policy-rule present-rule">
+                            <div class="policy-rule-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <strong>Present</strong>
+                                <span>80% – 100% participation</span>
+                            </div>
+                        </div>
+
+                        <div class="policy-rule partial-rule">
+                            <div class="policy-rule-icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <strong>Partial Attendance</strong>
+                                <span>Above 0% and below 80%</span>
+                            </div>
+                        </div>
+
+                        <div class="policy-rule absent-rule">
+                            <div class="policy-rule-icon">
+                                <i class="fa-solid fa-xmark"></i>
+                            </div>
+                            <div>
+                                <strong>Absent</strong>
+                                <span>0% participation</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="policy-note">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>
+                            Attendance thresholds can be customized by administrators
+                            according to the center's policies.
+                        </span>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,717 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/academic-management.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+                <a href="../academic/academic-management.html" class="nav-item" active>
+                    <span class="nav-icon">◈</span>
+                    <span>Academic Management</span>
+                </a>
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="academic-page">
+
+            <!-- PAGE HEADER -->
+            <section class="academic-header">
+                <div>
+                    <div class="academic-breadcrumb">
+                        Workspace <span>/</span> Academic Operations <span>/</span> Academic Management
+                    </div>
+                    <h1>Academic Management</h1>
+                    <p>Monitor academic performance, class quality and training effectiveness.</p>
+                </div>
+
+                <div class="academic-header-actions">
+                    <button class="academic-btn academic-btn-outline">
+                        <i class="fa-solid fa-file-export"></i>
+                        Export Academic Report
+                    </button>
+                    <button class="academic-btn academic-btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Follow-up Task
+                    </button>
+                </div>
+            </section>
+
+            <!-- SUMMARY CARDS -->
+            <section class="academic-summary-grid">
+
+                <article class="academic-summary-card">
+                    <div class="academic-summary-top">
+                        <span>Average Class Progress</span>
+                        <div class="academic-icon blue">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="academic-summary-value">82.5%</div>
+                    <div class="academic-summary-note">
+                        <span class="trend-positive">
+                            <i class="fa-solid fa-arrow-up"></i> 4.2%
+                        </span>
+                        vs. previous month
+                    </div>
+                </article>
+
+                <article class="academic-summary-card">
+                    <div class="academic-summary-top">
+                        <span>Average Attendance</span>
+                        <div class="academic-icon green">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                    </div>
+                    <div class="academic-summary-value">91.8%</div>
+                    <div class="academic-summary-note">
+                        <span class="trend-positive">
+                            <i class="fa-solid fa-arrow-up"></i> 2.6%
+                        </span>
+                        vs. previous month
+                    </div>
+                </article>
+
+                <article class="academic-summary-card">
+                    <div class="academic-summary-top">
+                        <span>Average Class Quality</span>
+                        <div class="academic-icon purple">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                    </div>
+                    <div class="academic-summary-value">87.4%</div>
+                    <div class="academic-summary-note">
+                        <span class="trend-positive">
+                            <i class="fa-solid fa-arrow-up"></i> 3.1%
+                        </span>
+                        vs. previous month
+                    </div>
+                </article>
+
+                <article class="academic-summary-card">
+                    <div class="academic-summary-top">
+                        <span>Classes At Risk</span>
+                        <div class="academic-icon orange">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                    </div>
+                    <div class="academic-summary-value">08</div>
+                    <div class="academic-summary-note">
+                        <span class="trend-negative">3 high priority</span>
+                        require attention
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- ACADEMIC PERFORMANCE -->
+            <section class="academic-panel">
+                <div class="academic-section-heading">
+                    <div>
+                        <h2>Academic Performance</h2>
+                        <p>Overall learning outcomes and course completion indicators.</p>
+                    </div>
+                    <button class="academic-btn academic-btn-outline academic-btn-small">
+                        <i class="fa-solid fa-chart-column"></i>
+                        View Performance Report
+                    </button>
+                </div>
+
+                <div class="performance-grid">
+
+                    <article class="performance-card">
+                        <div class="performance-card-heading">
+                            <span>Course Completion Rate</span>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="performance-value">78.6%</div>
+                        <div class="performance-progress">
+                            <div class="progress-track">
+                                <div class="progress-fill blue-fill" style="width: 78.6%"></div>
+                            </div>
+                            <span>Target: 85%</span>
+                        </div>
+                        <p class="performance-description">
+                            Percentage of students completing their enrolled courses.
+                        </p>
+                    </article>
+
+                    <article class="performance-card">
+                        <div class="performance-card-heading">
+                            <span>Learning Progress</span>
+                            <i class="fa-solid fa-bars-progress"></i>
+                        </div>
+                        <div class="performance-value">82.5%</div>
+                        <div class="performance-progress">
+                            <div class="progress-track">
+                                <div class="progress-fill green-fill" style="width: 82.5%"></div>
+                            </div>
+                            <span>Target: 90%</span>
+                        </div>
+                        <p class="performance-description">
+                            Actual learning progress compared with planned course progress.
+                        </p>
+                    </article>
+
+                    <article class="performance-card">
+                        <div class="performance-card-heading">
+                            <span>Assignment Completion</span>
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+                        <div class="performance-value">86.2%</div>
+                        <div class="performance-progress">
+                            <div class="progress-track">
+                                <div class="progress-fill purple-fill" style="width: 86.2%"></div>
+                            </div>
+                            <span>Target: 90%</span>
+                        </div>
+                        <p class="performance-description">
+                            Percentage of assigned homework completed by students.
+                        </p>
+                    </article>
+
+                    <article class="performance-card">
+                        <div class="performance-card-heading">
+                            <span>Student Engagement</span>
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div class="performance-value">89.4%</div>
+                        <div class="performance-progress">
+                            <div class="progress-track">
+                                <div class="progress-fill orange-fill" style="width: 89.4%"></div>
+                            </div>
+                            <span>Target: 85%</span>
+                        </div>
+                        <p class="performance-description">
+                            Student participation and interaction during lessons.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="academic-result-strip">
+                    <div>
+                        <span class="result-label">Learning Assessment Results</span>
+                        <strong>84.7%</strong>
+                        <span class="result-description">Average student assessment score</span>
+                    </div>
+                    <div class="result-indicator">
+                        <span class="result-dot"></span>
+                        Above expected performance
+                    </div>
+                </div>
+            </section>
+
+            <!-- CLASS QUALITY MONITORING -->
+            <section class="academic-panel">
+                <div class="academic-section-heading">
+                    <div>
+                        <h2>Class Quality Monitoring</h2>
+                        <p>Compare class performance across key academic indicators.</p>
+                    </div>
+                    <button class="academic-btn academic-btn-outline academic-btn-small">
+                        View All Classes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="academic-table-toolbar">
+                    <div class="academic-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search class or course...">
+                    </div>
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>English Communication</option>
+                        <option>Business Communication</option>
+                        <option>Daily Conversation</option>
+                    </select>
+
+                    <select>
+                        <option>All Quality Levels</option>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Needs Review</option>
+                    </select>
+                </div>
+
+                <div class="academic-table-wrapper">
+                    <table class="academic-table">
+                        <thead>
+                            <tr>
+                                <th>Class</th>
+                                <th>Progress</th>
+                                <th>Attendance</th>
+                                <th>Interaction</th>
+                                <th>Quality</th>
+                                <th>Academic Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="table-primary-text">Class A</div>
+                                    <div class="table-secondary-text">English Communication</div>
+                                </td>
+                                <td>
+                                    <div class="metric-cell">
+                                        <strong>95%</strong>
+                                        <div class="mini-progress">
+                                            <span class="green-fill" style="width:95%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="metric-good">96%</span></td>
+                                <td><span class="metric-good">90%</span></td>
+                                <td><strong>93.7%</strong></td>
+                                <td><span class="quality-badge excellent">Excellent</span></td>
+                                <td>
+                                    <button class="table-action" title="Review Class">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="table-primary-text">Class B</div>
+                                    <div class="table-secondary-text">Business Communication</div>
+                                </td>
+                                <td>
+                                    <div class="metric-cell">
+                                        <strong>65%</strong>
+                                        <div class="mini-progress">
+                                            <span class="orange-fill" style="width:65%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="metric-low">72%</span></td>
+                                <td><span class="metric-low">68%</span></td>
+                                <td><strong>68.3%</strong></td>
+                                <td><span class="quality-badge needs-review">Needs Review</span></td>
+                                <td>
+                                    <button class="table-action" title="Review Class">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="table-primary-text">Class C</div>
+                                    <div class="table-secondary-text">Daily Conversation</div>
+                                </td>
+                                <td>
+                                    <div class="metric-cell">
+                                        <strong>88%</strong>
+                                        <div class="mini-progress">
+                                            <span class="green-fill" style="width:88%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="metric-good">91%</span></td>
+                                <td><span class="metric-good">85%</span></td>
+                                <td><strong>88.0%</strong></td>
+                                <td><span class="quality-badge good">Good</span></td>
+                                <td>
+                                    <button class="table-action" title="Review Class">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="table-primary-text">Class D</div>
+                                    <div class="table-secondary-text">English Communication</div>
+                                </td>
+                                <td>
+                                    <div class="metric-cell">
+                                        <strong>78%</strong>
+                                        <div class="mini-progress">
+                                            <span class="orange-fill" style="width:78%"></span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="metric-medium">84%</span></td>
+                                <td><span class="metric-medium">79%</span></td>
+                                <td><strong>80.3%</strong></td>
+                                <td><span class="quality-badge good">Good</span></td>
+                                <td>
+                                    <button class="table-action" title="Review Class">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="academic-table-footer">
+                    <span>Showing 4 of 32 classes</span>
+                    <button class="academic-text-link">View all classes <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- CLASSES REQUIRING ATTENTION -->
+            <section class="academic-panel">
+                <div class="academic-section-heading">
+                    <div>
+                        <h2>Classes Requiring Attention</h2>
+                        <p>Identify academic risks and follow-up priorities.</p>
+                    </div>
+                    <span class="attention-count">8 classes need attention</span>
+                </div>
+
+                <div class="attention-list">
+
+                    <article class="attention-item high-priority">
+                        <div class="attention-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="attention-content">
+                            <div class="attention-title-row">
+                                <h3>Class B – Business Communication</h3>
+                                <span class="priority-badge high">High Priority</span>
+                            </div>
+                            <p>Learning progress is behind the planned schedule by 25%.</p>
+                            <div class="attention-meta">
+                                <span><i class="fa-solid fa-user"></i> Teacher: Michael Lee</span>
+                                <span><i class="fa-solid fa-calendar"></i> 12 sessions completed</span>
+                            </div>
+                        </div>
+                        <button class="academic-btn academic-btn-outline academic-btn-small">
+                            Review Class
+                        </button>
+                    </article>
+
+                    <article class="attention-item high-priority">
+                        <div class="attention-icon">
+                            <i class="fa-solid fa-user-xmark"></i>
+                        </div>
+                        <div class="attention-content">
+                            <div class="attention-title-row">
+                                <h3>Class E – English Communication</h3>
+                                <span class="priority-badge high">High Priority</span>
+                            </div>
+                            <p>Attendance rate has dropped below the expected threshold.</p>
+                            <div class="attention-meta">
+                                <span><i class="fa-solid fa-user"></i> Teacher: Sarah Wilson</span>
+                                <span><i class="fa-solid fa-users"></i> 6 students at risk</span>
+                            </div>
+                        </div>
+                        <button class="academic-btn academic-btn-outline academic-btn-small">
+                            Review Class
+                        </button>
+                    </article>
+
+                    <article class="attention-item medium-priority">
+                        <div class="attention-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <div class="attention-content">
+                            <div class="attention-title-row">
+                                <h3>Class F – Daily Conversation</h3>
+                                <span class="priority-badge medium">Medium Priority</span>
+                            </div>
+                            <p>Several students have not completed their assigned homework.</p>
+                            <div class="attention-meta">
+                                <span><i class="fa-solid fa-user"></i> Teacher: David Chen</span>
+                                <span><i class="fa-solid fa-clipboard-list"></i> 8 assignments pending</span>
+                            </div>
+                        </div>
+                        <button class="academic-btn academic-btn-outline academic-btn-small">
+                            Review Class
+                        </button>
+                    </article>
+
+                    <article class="attention-item medium-priority">
+                        <div class="attention-icon">
+                            <i class="fa-solid fa-calendar-xmark"></i>
+                        </div>
+                        <div class="attention-content">
+                            <div class="attention-title-row">
+                                <h3>Class G – Business Communication</h3>
+                                <span class="priority-badge medium">Medium Priority</span>
+                            </div>
+                            <p>Multiple sessions have been cancelled and require schedule review.</p>
+                            <div class="attention-meta">
+                                <span><i class="fa-solid fa-user"></i> Teacher: Emily Brown</span>
+                                <span><i class="fa-solid fa-calendar-xmark"></i> 3 cancelled sessions</span>
+                            </div>
+                        </div>
+                        <button class="academic-btn academic-btn-outline academic-btn-small">
+                            Review Class
+                        </button>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- ACADEMIC REVIEW -->
+            <section class="academic-panel">
+                <div class="academic-section-heading">
+                    <div>
+                        <h2>Academic Review</h2>
+                        <p>Evaluate teaching quality, course content and class effectiveness.</p>
+                    </div>
+                    <button class="academic-btn academic-btn-primary academic-btn-small">
+                        <i class="fa-solid fa-plus"></i>
+                        New Academic Review
+                    </button>
+                </div>
+
+                <div class="review-grid">
+
+                    <article class="review-card">
+                        <div class="review-card-icon blue">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <div class="review-card-content">
+                            <h3>Teacher Evaluation</h3>
+                            <p>Review teaching performance, classroom management and student feedback.</p>
+                            <div class="review-card-footer">
+                                <span>12 reviews pending</span>
+                                <a href="#">View Reviews <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-card-icon purple">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="review-card-content">
+                            <h3>Course Content Review</h3>
+                            <p>Evaluate course materials, lesson structure and learning objectives.</p>
+                            <div class="review-card-footer">
+                                <span>4 courses to review</span>
+                                <a href="#">View Courses <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-card-icon green">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <div class="review-card-content">
+                            <h3>Class Effectiveness</h3>
+                            <p>Assess learning outcomes and overall class performance after completion.</p>
+                            <div class="review-card-footer">
+                                <span>8 classes awaiting review</span>
+                                <a href="#">Review Classes <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-card-icon orange">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <div class="review-card-content">
+                            <h3>Support & Follow-up</h3>
+                            <p>Track academic issues, improvement plans and support actions.</p>
+                            <div class="review-card-footer">
+                                <span>6 open tasks</span>
+                                <a href="#">View Tasks <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</div>
+
+</body>
+</html>

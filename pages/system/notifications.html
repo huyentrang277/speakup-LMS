@@ -1,0 +1,536 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/notifications.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item" active>
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content notifications-page">
+
+            <!-- PAGE HEADER -->
+            <section class="notifications-heading">
+                <div>
+                    <div class="notifications-breadcrumb">Workspace / Notifications</div>
+                    <h1>Notifications</h1>
+                    <p>Stay updated with important activities and alerts across SpeakUp LMS.</p>
+                </div>
+
+                <div class="notifications-heading-actions">
+                    <button class="notification-btn notification-btn-outline" type="button">
+                        Archive All
+                    </button>
+                    <button class="notification-btn notification-btn-primary" type="button">
+                        ✓ Mark All as Read
+                    </button>
+                </div>
+            </section>
+
+            <!-- SUMMARY CARDS -->
+            <section class="notification-summary-grid">
+
+                <article class="notification-summary-card">
+                    <div class="notification-summary-info">
+                        <span>Total Notifications</span>
+                        <strong>128</strong>
+                        <small>All notifications</small>
+                    </div>
+                    <div class="notification-summary-icon total-icon">AL</div>
+                </article>
+
+                <article class="notification-summary-card">
+                    <div class="notification-summary-info">
+                        <span>Unread</span>
+                        <strong>18</strong>
+                        <small>Require your attention</small>
+                    </div>
+                    <div class="notification-summary-icon unread-icon">UN</div>
+                </article>
+
+                <article class="notification-summary-card">
+                    <div class="notification-summary-info">
+                        <span>Important</span>
+                        <strong>06</strong>
+                        <small>High-priority alerts</small>
+                    </div>
+                    <div class="notification-summary-icon important-icon">!</div>
+                </article>
+
+                <article class="notification-summary-card">
+                    <div class="notification-summary-info">
+                        <span>Archived</span>
+                        <strong>42</strong>
+                        <small>Stored notifications</small>
+                    </div>
+                    <div class="notification-summary-icon archived-icon">AR</div>
+                </article>
+
+            </section>
+
+            <!-- NOTIFICATION TOOLBAR -->
+            <section class="notification-toolbar">
+
+                <div class="notification-tabs">
+                    <button class="notification-tab active" type="button">
+                        All Notifications <span>128</span>
+                    </button>
+                    <button class="notification-tab" type="button">
+                        Unread <span>18</span>
+                    </button>
+                    <button class="notification-tab" type="button">
+                        Important <span>6</span>
+                    </button>
+                    <button class="notification-tab" type="button">
+                        Archived <span>42</span>
+                    </button>
+                </div>
+
+                <div class="notification-filters">
+                    <div class="notification-search">
+                        <span>⌕</span>
+                        <input type="text" placeholder="Search notifications...">
+                    </div>
+
+                    <select aria-label="Filter by category">
+                        <option>All Categories</option>
+                        <option>Academic</option>
+                        <option>Class Dispatch</option>
+                        <option>Schedule</option>
+                        <option>Attendance</option>
+                        <option>Finance</option>
+                        <option>System</option>
+                    </select>
+
+                    <select aria-label="Filter by priority">
+                        <option>All Priorities</option>
+                        <option>High</option>
+                        <option>Medium</option>
+                        <option>Low</option>
+                    </select>
+
+                    <select aria-label="Sort notifications">
+                        <option>Newest First</option>
+                        <option>Oldest First</option>
+                    </select>
+                </div>
+
+            </section>
+
+            <!-- NOTIFICATION LIST -->
+            <section class="notification-list-section">
+
+                <div class="notification-list-heading">
+                    <div>
+                        <h2>All Notifications</h2>
+                        <p>You have 18 unread notifications.</p>
+                    </div>
+
+                    <span class="notification-date-label">Today, December 8, 2026</span>
+                </div>
+
+                <div class="notification-list">
+
+                    <!-- ACADEMIC - UNREAD -->
+                    <article class="notification-item unread">
+                        <div class="notification-type-icon academic-notification">AC</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>Class Progress Behind Schedule</h3>
+                                    <span class="notification-category academic-category">Academic</span>
+                                    <span class="notification-priority high-priority">High</span>
+                                </div>
+                                <span class="notification-unread-dot"></span>
+                            </div>
+
+                            <p>
+                                Class <strong>BUS-001</strong> is 2 sessions behind the planned
+                                learning schedule. Academic Operations should review the class progress.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ 10 minutes ago</span>
+                                <span>Related: BUS-001</span>
+                                <span>Academic Operations</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">View Class →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                    <!-- CLASS DISPATCH - UNREAD -->
+                    <article class="notification-item unread">
+                        <div class="notification-type-icon dispatch-notification">CD</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>Teacher Accepted Class Invitation</h3>
+                                    <span class="notification-category dispatch-category">Class Dispatch</span>
+                                    <span class="notification-priority medium-priority">Medium</span>
+                                </div>
+                                <span class="notification-unread-dot"></span>
+                            </div>
+
+                            <p>
+                                <strong>Emily Johnson</strong> has accepted the teaching invitation
+                                for class <strong>ENG-002</strong>.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ 35 minutes ago</span>
+                                <span>Related: ENG-002</span>
+                                <span>Emily Johnson</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">View Invitation →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                    <!-- SCHEDULE - UNREAD -->
+                    <article class="notification-item unread">
+                        <div class="notification-type-icon schedule-notification">SC</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>Schedule Conflict Detected</h3>
+                                    <span class="notification-category schedule-category">Schedule</span>
+                                    <span class="notification-priority high-priority">High</span>
+                                </div>
+                                <span class="notification-unread-dot"></span>
+                            </div>
+
+                            <p>
+                                Teacher <strong>Michael Brown</strong> has overlapping sessions
+                                scheduled for today. Please review the teaching schedule.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ 1 hour ago</span>
+                                <span>Related: Schedule</span>
+                                <span>Academic Operations</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">View Schedule →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                    <!-- ATTENDANCE -->
+                    <article class="notification-item unread">
+                        <div class="notification-type-icon attendance-notification">AT</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>Attendance Not Completed</h3>
+                                    <span class="notification-category attendance-category">Attendance</span>
+                                    <span class="notification-priority medium-priority">Medium</span>
+                                </div>
+                                <span class="notification-unread-dot"></span>
+                            </div>
+
+                            <p>
+                                Attendance for session 08 of class <strong>COM-003</strong>
+                                has not been submitted by the assigned teacher.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ 2 hours ago</span>
+                                <span>Related: COM-003 / Session 08</span>
+                                <span>Sarah Wilson</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">Review Attendance →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                    <!-- FINANCE -->
+                    <article class="notification-item unread">
+                        <div class="notification-type-icon finance-notification">FI</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>Student Payment Received</h3>
+                                    <span class="notification-category finance-category">Finance</span>
+                                    <span class="notification-priority low-priority">Low</span>
+                                </div>
+                                <span class="notification-unread-dot"></span>
+                            </div>
+
+                            <p>
+                                A payment of <strong>₫5,000,000</strong> has been received
+                                for student <strong>STU-1024</strong>.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ 3 hours ago</span>
+                                <span>Related: Payment #PAY-1024</span>
+                                <span>Finance & Accounting</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">View Payment →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                    <!-- SYSTEM -->
+                    <article class="notification-item">
+                        <div class="notification-type-icon system-notification">SY</div>
+
+                        <div class="notification-content">
+                            <div class="notification-item-top">
+                                <div class="notification-title-group">
+                                    <h3>System Maintenance Completed</h3>
+                                    <span class="notification-category system-category">System</span>
+                                    <span class="notification-priority low-priority">Low</span>
+                                </div>
+                                <span class="notification-read-label">Read</span>
+                            </div>
+
+                            <p>
+                                Scheduled system maintenance has been completed successfully.
+                                All services are now operating normally.
+                            </p>
+
+                            <div class="notification-meta">
+                                <span>◷ Yesterday, 8:30 PM</span>
+                                <span>Related: System Update</span>
+                                <span>System Administrator</span>
+                            </div>
+                        </div>
+
+                        <div class="notification-item-actions">
+                            <a href="#" class="notification-view-link">View Details →</a>
+                            <button type="button" class="notification-more-btn" aria-label="More actions">⋯</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- PAGINATION -->
+                <div class="notification-pagination">
+                    <span>Showing 1–6 of 128 notifications</span>
+
+                    <div class="notification-pagination-actions">
+                        <button type="button" disabled>Previous</button>
+                        <button type="button" class="current-page">1</button>
+                        <button type="button">2</button>
+                        <button type="button">3</button>
+                        <span>...</span>
+                        <button type="button">22</button>
+                        <button type="button">Next</button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+</div>
+
+</body>
+</html>

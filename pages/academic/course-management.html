@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/course-management.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item active">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item">
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content course-management-page">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+                <div>
+                    <h1>Course Management</h1>
+                    <p>Manage courses, learning content and training programs.</p>
+                </div>
+
+                <div class="page-heading-actions">
+                    <button class="btn btn-outline">
+                        <i class="fa-solid fa-download"></i>
+                        Export
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Create Course
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="course-summary-grid">
+
+                <div class="course-summary-card">
+                    <div class="summary-icon blue">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div>
+                        <span>Total Courses</span>
+                        <h2>48</h2>
+                        <small>All registered courses</small>
+                    </div>
+                </div>
+
+                <div class="course-summary-card">
+                    <div class="summary-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <span>Active Courses</span>
+                        <h2>32</h2>
+                        <small>Currently available</small>
+                    </div>
+                </div>
+
+                <div class="course-summary-card">
+                    <div class="summary-icon orange">
+                        <i class="fa-solid fa-file-pen"></i>
+                    </div>
+                    <div>
+                        <span>Draft Courses</span>
+                        <h2>10</h2>
+                        <small>Work in progress</small>
+                    </div>
+                </div>
+
+                <div class="course-summary-card">
+                    <div class="summary-icon purple">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                        <span>Pending Approval</span>
+                        <h2>06</h2>
+                        <small>Waiting for review</small>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Course Directory -->
+            <section class="course-directory-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Course Directory</h2>
+                        <p>Browse and manage all training programs.</p>
+                    </div>
+
+                    <span class="course-total">48 Courses</span>
+                </div>
+
+                <!-- Filters -->
+                <div class="course-toolbar">
+
+                    <div class="course-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            placeholder="Search course name or code...">
+                    </div>
+
+                    <select>
+                        <option>All Categories</option>
+                        <option>Communication</option>
+                        <option>Business English</option>
+                        <option>Public Speaking</option>
+                    </select>
+
+                    <select>
+                        <option>All Levels</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Draft</option>
+                        <option>Pending Approval</option>
+                        <option>Archived</option>
+                    </select>
+
+                </div>
+
+                <!-- Course Table -->
+                <div class="course-table-wrapper">
+                    <table class="course-table">
+
+                        <thead>
+                            <tr>
+                                <th>Course Name</th>
+                                <th>Course Code</th>
+                                <th>Category</th>
+                                <th>Age Group</th>
+                                <th>Level</th>
+                                <th>Duration</th>
+                                <th>Lessons</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <div class="course-name-cell">
+                                        <div class="course-avatar">EC</div>
+                                        <div>
+                                            <strong>Everyday Communication</strong>
+                                            <small>Practical communication skills</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>COM-001</td>
+                                <td>Communication</td>
+                                <td>18–25</td>
+                                <td>Beginner</td>
+                                <td>24 Hours</td>
+                                <td>12</td>
+                                <td><span class="course-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn" title="View">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" title="Edit">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                    <button class="action-btn" title="More">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="course-name-cell">
+                                        <div class="course-avatar">PS</div>
+                                        <div>
+                                            <strong>Public Speaking Skills</strong>
+                                            <small>Presentation and confidence</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>COM-002</td>
+                                <td>Public Speaking</td>
+                                <td>18–35</td>
+                                <td>Intermediate</td>
+                                <td>30 Hours</td>
+                                <td>15</td>
+                                <td><span class="course-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="course-name-cell">
+                                        <div class="course-avatar">BE</div>
+                                        <div>
+                                            <strong>Business English</strong>
+                                            <small>Professional workplace communication</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>ENG-001</td>
+                                <td>Business English</td>
+                                <td>22–40</td>
+                                <td>Advanced</td>
+                                <td>36 Hours</td>
+                                <td>18</td>
+                                <td><span class="course-status pending">Pending Approval</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="course-name-cell">
+                                        <div class="course-avatar">KC</div>
+                                        <div>
+                                            <strong>Kids Communication</strong>
+                                            <small>Confidence and social interaction</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>KID-001</td>
+                                <td>Communication</td>
+                                <td>6–12</td>
+                                <td>Beginner</td>
+                                <td>20 Hours</td>
+                                <td>10</td>
+                                <td><span class="course-status draft">Draft</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="course-name-cell">
+                                        <div class="course-avatar">IC</div>
+                                        <div>
+                                            <strong>Intermediate Communication</strong>
+                                            <small>Advanced daily interaction</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>COM-003</td>
+                                <td>Communication</td>
+                                <td>18–30</td>
+                                <td>Intermediate</td>
+                                <td>28 Hours</td>
+                                <td>14</td>
+                                <td><span class="course-status active">Active</span></td>
+                                <td>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-regular fa-pen-to-square"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="course-pagination">
+                    <span>Showing 1–5 of 48 courses</span>
+                    <div class="pagination-controls">
+                        <button disabled>
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="current">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>...</button>
+                        <button>10</button>
+                        <button>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,736 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Management | SPEAKUP LMS</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/pages/class-dispatch.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-logo">S</div>
+            <div class="brand-info">
+                <h2>SPEAKUP</h2>
+                <span>Learning Management</span>
+            </div>
+        </div>
+
+        <div class="sidebar-scroll">
+
+            <!-- WORKSPACE -->
+            <div class="nav-section">
+                <div class="nav-section-title">WORKSPACE</div>
+
+                <a href="../dashboard/dashboard.html"
+                   class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+
+            <!-- ACADEMIC -->
+            <div class="nav-section">
+                <div class="nav-section-title">ACADEMIC OPERATIONS</div>
+
+                <a href="../academic/course-management.html" class="nav-item">
+                    <span class="nav-icon">▤</span>
+                    <span>Course Management</span>
+                </a>
+
+                <a href="../academic/class-management.html" class="nav-item">
+                    <span class="nav-icon">▣</span>
+                    <span>Class Management</span>
+                </a>
+
+                <a href="../academic/class-dispatch.html" class="nav-item" active>
+                    <span class="nav-icon">⇄</span>
+                    <span>Class Dispatch</span>
+                    <span class="nav-badge">8</span>
+                </a>
+
+                <a href="../academic/live-classroom.html" class="nav-item">
+                    <span class="nav-icon live-icon">●</span>
+                    <span>Live Classroom</span>
+                    <span class="live-dot"></span>
+                </a>
+
+                <a href="../academic/schedules.html" class="nav-item">
+                    <span class="nav-icon">▦</span>
+                    <span>Schedules</span>
+                </a>
+
+                <a href="../academic/attendance-evaluation.html" class="nav-item">
+                    <span class="nav-icon">✓</span>
+                    <span>Attendance & Evaluation</span>
+                </a>
+
+            </div>
+
+            <!-- PEOPLE -->
+            <div class="nav-section">
+                <div class="nav-section-title">PEOPLE MANAGEMENT</div>
+
+                <a href="../people/student-management.html" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Student Management</span>
+                </a>
+
+                <a href="../people/teacher-management.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Teacher Management</span>
+                </a>
+
+                <a href="../people/staff-departments.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Staff & Departments</span>
+                </a>
+            </div>
+
+            <!-- BUSINESS -->
+            <div class="nav-section">
+                <div class="nav-section-title">BUSINESS OPERATIONS</div>
+
+                <a href="../business/sales-crm.html" class="nav-item">
+                    <span class="nav-icon">◫</span>
+                    <span>Sales & CRM</span>
+                </a>
+
+                <a href="../business/finance-accounting.html" class="nav-item">
+                    <span class="nav-icon">$</span>
+                    <span>Finance & Accounting</span>
+                </a>
+
+                <a href="../business/reports-analytics.html" class="nav-item">
+                    <span class="nav-icon">▥</span>
+                    <span>Reports & Analytics</span>
+                </a>
+            </div>
+
+            <!-- SYSTEM -->
+            <div class="nav-section">
+                <div class="nav-section-title">SYSTEM</div>
+
+                <a href="../system/notifications.html" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../system/settings.html" class="nav-item">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+            <div class="sidebar-user-avatar">AD</div>
+            <div class="sidebar-user-info">
+                <strong>Admin User</strong>
+                <span>Administrator</span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="main-header">
+
+            <div class="header-left">
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search anything...">
+                    <kbd>Ctrl K</kbd>
+                </div>
+
+                <a href="pages/System/notifications.html"
+                   class="header-action notification-btn">
+                    ♧
+                    <span class="notification-dot"></span>
+                </a>
+
+                <div class="header-divider"></div>
+
+                <div class="header-profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <strong>Admin User</strong>
+                        <span>Administrator</span>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content class-dispatch-page">
+
+            <!-- Page Heading -->
+            <section class="page-heading">
+                <div>
+                    <h1>Class Dispatch</h1>
+                    <p>Find, match and assign qualified teachers to learning classes.</p>
+                </div>
+
+                <div class="page-heading-actions">
+                    <button class="btn btn-outline">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        Dispatch History
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Find Matching Teachers
+                    </button>
+                </div>
+            </section>
+
+            <!-- Summary Cards -->
+            <section class="dispatch-summary-grid">
+
+                <div class="dispatch-summary-card">
+                    <div class="summary-icon blue">
+                        <i class="fa-solid fa-chalkboard"></i>
+                    </div>
+                    <div>
+                        <span>Unassigned Classes</span>
+                        <h2>12</h2>
+                        <small>Waiting for teachers</small>
+                    </div>
+                </div>
+
+                <div class="dispatch-summary-card">
+                    <div class="summary-icon orange">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+                    <div>
+                        <span>Pending Invitations</span>
+                        <h2>08</h2>
+                        <small>Waiting for responses</small>
+                    </div>
+                </div>
+
+                <div class="dispatch-summary-card">
+                    <div class="summary-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <span>Accepted Classes</span>
+                        <h2>24</h2>
+                        <small>Successfully assigned</small>
+                    </div>
+                </div>
+
+                <div class="dispatch-summary-card">
+                    <div class="summary-icon red">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </div>
+                    <div>
+                        <span>Rejected / Expired</span>
+                        <h2>05</h2>
+                        <small>Require reassignment</small>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- A. Classes Waiting for Teachers -->
+            <section class="dispatch-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Classes Waiting for Teachers</h2>
+                        <p>Classes that need a qualified teacher assignment.</p>
+                    </div>
+                    <span class="dispatch-count">12 Unassigned</span>
+                </div>
+
+                <div class="dispatch-toolbar">
+                    <div class="dispatch-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            placeholder="Search class name or ID...">
+                    </div>
+
+                    <select>
+                        <option>All Courses</option>
+                        <option>Everyday Communication</option>
+                        <option>Public Speaking</option>
+                        <option>Business English</option>
+                    </select>
+
+                    <select>
+                        <option>All Class Types</option>
+                        <option>1:1</option>
+                        <option>Group</option>
+                    </select>
+
+                    <select>
+                        <option>All Priorities</option>
+                        <option>Urgent</option>
+                        <option>High</option>
+                        <option>Normal</option>
+                    </select>
+                </div>
+
+                <div class="dispatch-table-wrapper">
+                    <table class="dispatch-table">
+
+                        <thead>
+                            <tr>
+                                <th>Class</th>
+                                <th>Course</th>
+                                <th>Age Group</th>
+                                <th>Schedule</th>
+                                <th>Class Type</th>
+                                <th>Required Level</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="selected-class-row">
+                                <td>
+                                    <strong>Communication A2</strong>
+                                    <small>CLS-012</small>
+                                </td>
+                                <td>Everyday Communication</td>
+                                <td>18–25</td>
+                                <td>Mon / Wed<br>19:00–20:30</td>
+                                <td><span class="dispatch-type group">Group</span></td>
+                                <td>Intermediate</td>
+                                <td><span class="priority urgent">Urgent</span></td>
+                                <td><span class="dispatch-status unassigned">Unassigned</span></td>
+                                <td>
+                                    <button class="dispatch-select-btn selected">
+                                        Selected
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Business English 1:1</strong>
+                                    <small>CLS-015</small>
+                                </td>
+                                <td>Business English</td>
+                                <td>25–40</td>
+                                <td>Tue / Thu<br>18:00–19:00</td>
+                                <td><span class="dispatch-type individual">1:1</span></td>
+                                <td>Advanced</td>
+                                <td><span class="priority high">High</span></td>
+                                <td><span class="dispatch-status unassigned">Unassigned</span></td>
+                                <td>
+                                    <button class="dispatch-select-btn">
+                                        Select Class
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Kids Communication</strong>
+                                    <small>CLS-018</small>
+                                </td>
+                                <td>Kids Communication</td>
+                                <td>6–12</td>
+                                <td>Sat / Sun<br>09:00–10:30</td>
+                                <td><span class="dispatch-type group">Group</span></td>
+                                <td>Intermediate</td>
+                                <td><span class="priority normal">Normal</span></td>
+                                <td><span class="dispatch-status unassigned">Unassigned</span></td>
+                                <td>
+                                    <button class="dispatch-select-btn">
+                                        Select Class
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Public Speaking B1</strong>
+                                    <small>CLS-020</small>
+                                </td>
+                                <td>Public Speaking</td>
+                                <td>18–30</td>
+                                <td>Mon / Fri<br>20:00–21:00</td>
+                                <td><span class="dispatch-type group">Group</span></td>
+                                <td>Advanced</td>
+                                <td><span class="priority high">High</span></td>
+                                <td><span class="dispatch-status unassigned">Unassigned</span></td>
+                                <td>
+                                    <button class="dispatch-select-btn">
+                                        Select Class
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dispatch-table-footer">
+                    <span>Showing 4 of 12 unassigned classes</span>
+                    <a href="#">View all classes <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </section>
+
+            <!-- B. Teacher Matching -->
+            <section class="dispatch-section teacher-matching-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Teacher Matching</h2>
+                        <p>Recommended teachers based on class requirements and performance.</p>
+                    </div>
+
+                    <button class="btn btn-primary">
+                        <i class="fa-solid fa-rotate"></i>
+                        Find Matching Teachers
+                    </button>
+                </div>
+
+                <!-- Selected Class Information -->
+                <div class="selected-class-info">
+                    <div>
+                        <span class="selected-label">SELECTED CLASS</span>
+                        <h3>Communication A2 <span>CLS-012</span></h3>
+                        <p>Everyday Communication · Group · Age 18–25</p>
+                    </div>
+
+                    <div class="selected-schedule">
+                        <i class="fa-regular fa-calendar"></i>
+                        Mon / Wed · 19:00–20:30
+                    </div>
+                </div>
+
+                <!-- Matching Criteria -->
+                <div class="matching-criteria">
+                    <div class="criteria-heading">
+                        <strong>Matching Criteria</strong>
+                        <span>Teacher compatibility requirements</span>
+                    </div>
+
+                    <div class="criteria-list">
+                        <span><i class="fa-solid fa-check-circle"></i> Course Expertise</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Age Group</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Qualification</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Availability</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Class Experience</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Teaching Quality</span>
+                    </div>
+                </div>
+
+                <!-- Teacher Results -->
+                <div class="matching-results-header">
+                    <div>
+                        <h3>Recommended Teachers</h3>
+                        <p>Teachers ranked by matching suitability.</p>
+                    </div>
+                    <span>08 Teachers Found</span>
+                </div>
+
+                <div class="teacher-matching-table-wrapper">
+                    <table class="teacher-matching-table">
+
+                        <thead>
+                            <tr>
+                                <th>Teacher</th>
+                                <th>Expertise</th>
+                                <th>Availability</th>
+                                <th>Acceptance Rate</th>
+                                <th>Completion Rate</th>
+                                <th>Quality</th>
+                                <th>Match Score</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <div class="matching-teacher">
+                                        <div class="matching-avatar">AW</div>
+                                        <div>
+                                            <strong>Anna Wilson</strong>
+                                            <small>TEA-001 · 5 years experience</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td><span class="availability available">Available</span></td>
+                                <td>92%</td>
+                                <td>98%</td>
+                                <td><strong class="quality-score">4.9</strong> / 5</td>
+                                <td>
+                                    <div class="match-score">
+                                        <strong>96%</strong>
+                                        <div class="match-track">
+                                            <div style="width:96%"></div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="invite-btn">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                        Invite
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="matching-teacher">
+                                        <div class="matching-avatar">DM</div>
+                                        <div>
+                                            <strong>David Miller</strong>
+                                            <small>TEA-002 · 4 years experience</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td><span class="availability available">Available</span></td>
+                                <td>85%</td>
+                                <td>95%</td>
+                                <td><strong class="quality-score">4.7</strong> / 5</td>
+                                <td>
+                                    <div class="match-score">
+                                        <strong>91%</strong>
+                                        <div class="match-track">
+                                            <div style="width:91%"></div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="invite-btn">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                        Invite
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="matching-teacher">
+                                        <div class="matching-avatar">SJ</div>
+                                        <div>
+                                            <strong>Sarah Johnson</strong>
+                                            <small>TEA-003 · 6 years experience</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td><span class="availability busy">Busy</span></td>
+                                <td>90%</td>
+                                <td>96%</td>
+                                <td><strong class="quality-score">4.8</strong> / 5</td>
+                                <td>
+                                    <div class="match-score">
+                                        <strong>84%</strong>
+                                        <div class="match-track">
+                                            <div style="width:84%"></div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="invite-btn disabled" disabled>
+                                        Unavailable
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="matching-teacher">
+                                        <div class="matching-avatar">MJ</div>
+                                        <div>
+                                            <strong>Michael James</strong>
+                                            <small>TEA-004 · 3 years experience</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Communication</td>
+                                <td><span class="availability available">Available</span></td>
+                                <td>81%</td>
+                                <td>93%</td>
+                                <td><strong class="quality-score">4.6</strong> / 5</td>
+                                <td>
+                                    <div class="match-score">
+                                        <strong>82%</strong>
+                                        <div class="match-track">
+                                            <div style="width:82%"></div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="invite-btn">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                        Invite
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="matching-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Match scores are calculated from course expertise, age group,
+                    qualifications, availability and teaching performance.
+                </div>
+
+            </section>
+
+            <!-- C. Dispatch History -->
+            <section class="dispatch-section dispatch-history-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Dispatch History</h2>
+                        <p>Track teacher invitations and assignment responses.</p>
+                    </div>
+
+                    <a href="#" class="view-history-link">
+                        View Full History
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="dispatch-toolbar">
+                    <div class="dispatch-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                            placeholder="Search class or teacher...">
+                    </div>
+
+                    <select>
+                        <option>All Invitation Status</option>
+                        <option>Accepted</option>
+                        <option>Rejected</option>
+                        <option>Expired</option>
+                        <option>Pending</option>
+                    </select>
+                </div>
+
+                <div class="dispatch-history-table-wrapper">
+                    <table class="dispatch-history-table">
+
+                        <thead>
+                            <tr>
+                                <th>Class</th>
+                                <th>Teacher</th>
+                                <th>Sent At</th>
+                                <th>Response Time</th>
+                                <th>Status</th>
+                                <th>Rejection Reason</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <strong>Communication A2</strong>
+                                    <small>CLS-012</small>
+                                </td>
+                                <td>Anna Wilson</td>
+                                <td>Dec 07, 10:30</td>
+                                <td>12 minutes</td>
+                                <td><span class="invitation-status accepted">Accepted</span></td>
+                                <td>—</td>
+                                <td><button class="history-action">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Business English 1:1</strong>
+                                    <small>CLS-015</small>
+                                </td>
+                                <td>David Miller</td>
+                                <td>Dec 07, 11:15</td>
+                                <td>25 minutes</td>
+                                <td><span class="invitation-status rejected">Rejected</span></td>
+                                <td>Schedule conflict</td>
+                                <td><button class="history-action">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Kids Communication</strong>
+                                    <small>CLS-018</small>
+                                </td>
+                                <td>Michael James</td>
+                                <td>Dec 06, 14:00</td>
+                                <td>—</td>
+                                <td><span class="invitation-status expired">Expired</span></td>
+                                <td>No response</td>
+                                <td><button class="history-action">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <strong>Public Speaking B1</strong>
+                                    <small>CLS-020</small>
+                                </td>
+                                <td>Sarah Johnson</td>
+                                <td>Dec 06, 09:20</td>
+                                <td>Pending</td>
+                                <td><span class="invitation-status pending">Pending</span></td>
+                                <td>—</td>
+                                <td><button class="history-action">View</button></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="dispatch-table-footer">
+                    <span>Showing 4 recent invitations</span>
+                    <a href="#">View all history <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>

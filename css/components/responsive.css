@@ -1,0 +1,134 @@
+
+/* =====================================================
+   COMPONENT RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1200px) {
+
+    .header {
+        padding: 0 20px;
+    }
+
+    .header-search {
+        width: 190px;
+    }
+
+    .summary-value {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .sidebar {
+        width: 76px;
+    }
+
+    .sidebar .brand-name,
+    .sidebar .brand-subtitle,
+    .sidebar .nav-section-title,
+    .sidebar .nav-label,
+    .sidebar .nav-badge,
+    .sidebar .sidebar-user-info {
+        display: none;
+    }
+
+    .sidebar .sidebar-brand,
+    .sidebar .nav-item,
+    .sidebar .sidebar-user {
+        justify-content: center;
+    }
+
+    .sidebar .sidebar-brand {
+        padding: 0;
+    }
+
+    .sidebar .nav-item {
+        padding: 12px 0;
+    }
+
+    .header-search {
+        width: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 64px;
+        padding: 0 14px;
+    }
+
+    .header-search {
+        display: none;
+    }
+
+    .header-profile .profile-info,
+    .header-profile .profile-arrow {
+        display: none;
+    }
+
+    .breadcrumb {
+        font-size: 11px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .card-header {
+        padding: 14px 15px;
+    }
+
+    .filter-bar {
+        align-items: stretch;
+    }
+
+    .filter-bar > * {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .modal {
+        max-width: 100%;
+    }
+
+    .modal-body {
+        padding: 16px;
+    }
+
+    .modal-header,
+    .modal-footer {
+        padding: 14px 16px;
+    }
+
+    .table-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .sidebar {
+        width: 0;
+        transform: translateX(-100%);
+    }
+
+    .sidebar.mobile-open {
+        width: 260px;
+        transform: translateX(0);
+    }
+
+    .summary-card {
+        padding: 15px;
+    }
+
+    .summary-value {
+        font-size: 22px;
+    }
+
+    .btn {
+        font-size: 11px;
+    }
+}

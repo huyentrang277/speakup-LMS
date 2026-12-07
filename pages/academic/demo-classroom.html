@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakUp | Demo Classroom</title>
+
+    <link rel="stylesheet" href="../../css/pages/demo-classroom.css">
+        <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="classroom-window-body">
+
+<div class="classroom-window">
+
+    <!-- TOP BAR -->
+    <header class="classroom-topbar">
+
+        <div class="classroom-brand">
+            <div class="classroom-logo">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <div>
+                <strong>SpeakUp Classroom</strong>
+                <span>Online Learning Platform</span>
+            </div>
+        </div>
+
+        <div class="classroom-session-info">
+            <div class="session-title">
+                <strong>SPK Beginner A1</strong>
+                <span>CLS-2026-001 · Lesson 05</span>
+            </div>
+
+            <div class="session-live">
+                <span class="live-indicator"></span>
+                LIVE
+            </div>
+
+            <div class="session-duration">
+                <i class="fa-regular fa-clock"></i>
+                00:35:24
+            </div>
+        </div>
+
+        <div class="classroom-top-actions">
+            <div class="admin-view-label">
+                <i class="fa-solid fa-eye"></i>
+                Admin View
+            </div>
+
+            <button class="top-action-btn" title="Settings">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+
+            <a href="live-classroom.html" class="close-classroom-btn" title="Close classroom">
+                <i class="fa-solid fa-xmark"></i>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- CLASSROOM MAIN -->
+    <main class="classroom-main">
+
+        <!-- VIDEO AREA -->
+        <section class="classroom-video-area">
+
+            <div class="video-area-header">
+                <div>
+                    <h2>Classroom Session</h2>
+                    <p>Teacher and students are currently in this room.</p>
+                </div>
+
+                <div class="video-area-tools">
+                    <span>
+                        <i class="fa-solid fa-users"></i>
+                        6 Participants
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Secure Session
+                    </span>
+                </div>
+            </div>
+
+
+            <!-- MAIN TEACHER VIDEO -->
+            <div class="main-video-container">
+
+                <div class="teacher-video">
+
+                    <div class="teacher-video-content">
+
+                        <div class="teacher-avatar-large">
+                            AW
+                        </div>
+
+                        <h2>Anna Wilson</h2>
+                        <p>English Teacher</p>
+
+                        <span class="video-placeholder-label">
+                            <i class="fa-solid fa-video"></i>
+                            Teacher Video Preview
+                        </span>
+
+                    </div>
+
+                    <div class="teacher-video-name">
+                        <i class="fa-solid fa-microphone"></i>
+                        Anna Wilson
+                        <span class="speaker-label">Speaking</span>
+                    </div>
+
+                    <div class="video-quality">
+                        <i class="fa-solid fa-wifi"></i>
+                        Excellent Connection
+                    </div>
+
+                </div>
+
+                <!-- SHARED SCREEN PREVIEW -->
+                <div class="screen-share-preview">
+
+                    <div class="screen-share-top">
+                        <span>
+                            <i class="fa-solid fa-display"></i>
+                            Shared Screen
+                        </span>
+
+                        <span>Teacher Presentation</span>
+                    </div>
+
+                    <div class="presentation-content">
+                        <span class="presentation-label">SPEAKING PRACTICE</span>
+                        <h2>Introducing Yourself</h2>
+
+                        <div class="presentation-divider"></div>
+
+                        <p>Let's talk about ourselves!</p>
+
+                        <div class="presentation-question">
+                            01. What is your name?
+                        </div>
+
+                        <div class="presentation-question">
+                            02. Where are you from?
+                        </div>
+
+                        <div class="presentation-question">
+                            03. What do you do?
+                        </div>
+
+                        <span class="presentation-footer">
+                            SpeakUp · Beginner Communication Course
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- STUDENT VIDEO GRID -->
+            <div class="student-video-grid">
+
+                <div class="student-video-card">
+                    <div class="student-video-avatar blue">MJ</div>
+                    <div class="student-video-name">
+                        <i class="fa-solid fa-microphone"></i>
+                        Michael Johnson
+                    </div>
+                </div>
+
+                <div class="student-video-card">
+                    <div class="student-video-avatar purple">SC</div>
+                    <div class="student-video-name">
+                        <i class="fa-solid fa-microphone-slash"></i>
+                        Sophia Chen
+                    </div>
+                </div>
+
+                <div class="student-video-card">
+                    <div class="student-video-avatar orange">LT</div>
+                    <div class="student-video-name">
+                        <i class="fa-solid fa-microphone"></i>
+                        Liam Taylor
+                    </div>
+                </div>
+
+                <div class="student-video-card">
+                    <div class="student-video-avatar green">OB</div>
+                    <div class="student-video-name">
+                        <i class="fa-solid fa-microphone"></i>
+                        Olivia Brown
+                    </div>
+                </div>
+
+                <div class="student-video-card">
+                    <div class="student-video-avatar pink">ET</div>
+                    <div class="student-video-name">
+                        <i class="fa-solid fa-microphone-slash"></i>
+                        Emma Thomas
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- CLASS STATUS -->
+            <div class="classroom-status-bar">
+
+                <div class="status-item">
+                    <span class="status-dot green"></span>
+                    <span>Connection Stable</span>
+                </div>
+
+                <div class="status-item">
+                    <i class="fa-solid fa-user-check"></i>
+                    <span>5 Students Online</span>
+                </div>
+
+                <div class="status-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>35 Minutes Elapsed</span>
+                </div>
+
+                <div class="status-item">
+                    <i class="fa-solid fa-record-vinyl"></i>
+                    <span>Recording Active</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="classroom-sidebar">
+
+            <!-- SIDEBAR TABS -->
+            <div class="classroom-sidebar-tabs">
+                <button class="sidebar-tab active">
+                    <i class="fa-solid fa-users"></i>
+                    Participants
+                    <span>6</span>
+                </button>
+
+                <button class="sidebar-tab">
+                    <i class="fa-solid fa-comments"></i>
+                    Chat
+                </button>
+            </div>
+
+            <!-- PARTICIPANTS & ATTENDANCE -->
+        <!-- PARTICIPANTS -->
+            <section class="classroom-panel classroom-participants">
+                <div class="classroom-panel-header">
+                    <h3>Participants</h3>
+                    <span class="participant-count">6</span>
+                </div>
+
+                <div class="participant-list">
+
+                    <!-- Teacher -->
+                    <div class="participant-row">
+                        <div class="participant-avatar teacher-avatar">AW</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Anna Wilson</span>
+                            <span class="participant-role">Teacher · Host</span>
+                        </div>
+                        <span class="participant-live-status online"></span>
+                    </div>
+
+                    <!-- Students -->
+                    <div class="participant-row">
+                        <div class="participant-avatar">MJ</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Michael Johnson</span>
+                            <span class="participant-role">Student</span>
+                        </div>
+                        <span class="participant-attendance">95%</span>
+                        <span class="participant-live-status online"></span>
+                    </div>
+
+                    <div class="participant-row">
+                        <div class="participant-avatar">SC</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Sophia Chen</span>
+                            <span class="participant-role">Student</span>
+                        </div>
+                        <span class="participant-attendance">90%</span>
+                        <span class="participant-live-status online"></span>
+                    </div>
+
+                    <div class="participant-row">
+                        <div class="participant-avatar">LT</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Liam Taylor</span>
+                            <span class="participant-role">Student</span>
+                        </div>
+                        <span class="participant-attendance">70%</span>
+                        <span class="participant-live-status online"></span>
+                    </div>
+
+                    <div class="participant-row">
+                        <div class="participant-avatar">OB</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Olivia Brown</span>
+                            <span class="participant-role">Student</span>
+                        </div>
+                        <span class="participant-attendance">95%</span>
+                        <span class="participant-live-status online"></span>
+                    </div>
+
+                    <div class="participant-row">
+                        <div class="participant-avatar">ET</div>
+                        <div class="participant-info">
+                            <span class="participant-name">Emma Thomas</span>
+                            <span class="participant-role">Student</span>
+                        </div>
+                        <span class="participant-attendance">85%</span>
+                        <span class="participant-live-status offline"></span>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- CHAT -->
+            <section class="classroom-panel classroom-chat">
+                <div class="classroom-panel-header">
+                    <h3>Class Chat</h3>
+                    <span class="chat-status">Live</span>
+                </div>
+
+                <div class="chat-messages">
+
+                    <div class="chat-message">
+                        <span class="chat-sender">Anna Wilson</span>
+                        <p>Welcome everyone! Let's get started.</p>
+                        <span class="chat-time">10:02 AM</span>
+                    </div>
+
+                    <div class="chat-message">
+                        <span class="chat-sender">Michael Johnson</span>
+                        <p>Good morning, teacher!</p>
+                        <span class="chat-time">10:03 AM</span>
+                    </div>
+
+                    <div class="chat-message">
+                        <span class="chat-sender">Sophia Chen</span>
+                        <p>I'm ready.</p>
+                        <span class="chat-time">10:04 AM</span>
+                    </div>
+
+                    <div class="chat-message">
+                        <span class="chat-sender">Anna Wilson</span>
+                        <p>Today we will practice daily conversations.</p>
+                        <span class="chat-time">10:05 AM</span>
+                    </div>
+
+                </div>
+
+                <div class="chat-input-area">
+                    <input type="text" placeholder="Message..." disabled>
+                    <button type="button" disabled>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </section>
+
+        </aside>
+
+    </main>
+
+
+    <!-- BOTTOM CONTROL BAR -->
+    <footer class="classroom-controlbar">
+
+        <div class="controlbar-left">
+            <div class="controlbar-class-info">
+                <strong>SPK Beginner A1</strong>
+                <span>00:35:24</span>
+            </div>
+        </div>
+
+
+        <div class="controlbar-center">
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-microphone"></i>
+                </span>
+                <span>Mute</span>
+            </button>
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-video"></i>
+                </span>
+                <span>Camera</span>
+            </button>
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-desktop"></i>
+                </span>
+                <span>Share</span>
+            </button>
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-chalkboard"></i>
+                </span>
+                <span>Whiteboard</span>
+            </button>
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-record-vinyl"></i>
+                </span>
+                <span>Recording</span>
+            </button>
+
+            <button class="classroom-control-btn">
+                <span class="control-icon">
+                    <i class="fa-solid fa-users"></i>
+                </span>
+                <span>Participants</span>
+            </button>
+
+        </div>
+
+
+        <div class="controlbar-right">
+
+            <span class="admin-mode-text">
+                <i class="fa-solid fa-eye"></i>
+                Monitoring
+            </span>
+
+            <a href="live-classroom.html" class="leave-class-btn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Leave
+            </a>
+
+        </div>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
